@@ -1,0 +1,474 @@
+{
+  "total_pairs": 2410,
+  "abstention_pairs": 165,
+  "usable_chunks": 741,
+  "chunks_with_pairs": 694,
+  "coverage_pct": 93.7,
+  "target_range": [
+    1500,
+    3000
+  ],
+  "in_target_range": true,
+  "per_document": [
+    {
+      "doc": "1611.04558v2.pdf",
+      "pairs": 159,
+      "usable_chunks": 49,
+      "chunks_covered": 48
+    },
+    {
+      "doc": "1706.03762v7.pdf",
+      "pairs": 98,
+      "usable_chunks": 33,
+      "chunks_covered": 30
+    },
+    {
+      "doc": "1803.11175v2.pdf",
+      "pairs": 43,
+      "usable_chunks": 14,
+      "chunks_covered": 13
+    },
+    {
+      "doc": "1907.11692v1.pdf",
+      "pairs": 65,
+      "usable_chunks": 18,
+      "chunks_covered": 18
+    },
+    {
+      "doc": "2005.11401v4.pdf",
+      "pairs": 148,
+      "usable_chunks": 45,
+      "chunks_covered": 42
+    },
+    {
+      "doc": "2020.acl-main.442.pdf",
+      "pairs": 133,
+      "usable_chunks": 34,
+      "chunks_covered": 34
+    },
+    {
+      "doc": "2402.19473v6.pdf",
+      "pairs": 309,
+      "usable_chunks": 79,
+      "chunks_covered": 78
+    },
+    {
+      "doc": "2501.09136v4.pdf",
+      "pairs": 315,
+      "usable_chunks": 88,
+      "chunks_covered": 85
+    },
+    {
+      "doc": "Collobert-2011.docx",
+      "pairs": 266,
+      "usable_chunks": 107,
+      "chunks_covered": 94
+    },
+    {
+      "doc": "J18-1006.docx",
+      "pairs": 21,
+      "usable_chunks": 5,
+      "chunks_covered": 5
+    },
+    {
+      "doc": "K16-1002.pdf",
+      "pairs": 130,
+      "usable_chunks": 37,
+      "chunks_covered": 35
+    },
+    {
+      "doc": "P02-1040.docx",
+      "pairs": 95,
+      "usable_chunks": 30,
+      "chunks_covered": 27
+    },
+    {
+      "doc": "W96-0213.pdf",
+      "pairs": 62,
+      "usable_chunks": 16,
+      "chunks_covered": 15
+    },
+    {
+      "doc": "s41598-026-74685-z_reference.docx",
+      "pairs": 184,
+      "usable_chunks": 50,
+      "chunks_covered": 46
+    },
+    {
+      "doc": "s41598-026-75362-x_reference.docx",
+      "pairs": 256,
+      "usable_chunks": 82,
+      "chunks_covered": 78
+    },
+    {
+      "doc": "slidsahre-file (1).pptx",
+      "pairs": 60,
+      "usable_chunks": 19,
+      "chunks_covered": 16
+    },
+    {
+      "doc": "slidsahre-file (2).pptx",
+      "pairs": 12,
+      "usable_chunks": 6,
+      "chunks_covered": 5
+    },
+    {
+      "doc": "slidsahre-file (3).pptx",
+      "pairs": 7,
+      "usable_chunks": 7,
+      "chunks_covered": 5
+    },
+    {
+      "doc": "slidsahre-file (4).pptx",
+      "pairs": 32,
+      "usable_chunks": 16,
+      "chunks_covered": 16
+    },
+    {
+      "doc": "slidsahre-file.pptx",
+      "pairs": 15,
+      "usable_chunks": 6,
+      "chunks_covered": 4
+    }
+  ],
+  "styles": {
+    "factual": 442,
+    "reworded": 449,
+    "why_how": 480,
+    "full_sentence": 455,
+    "short": 413,
+    "abstention": 165,
+    "table": 6
+  },
+  "chunks_without_pairs": [
+    {
+      "chunk_id": "1611.04558v2_0008",
+      "source_doc": "1611.04558v2.pdf",
+      "location": "page 2",
+      "type": "text",
+      "preview": "An early attempt is the work in [7], where the authors modify an attention-based encoder-d"
+    },
+    {
+      "chunk_id": "1706.03762v7_0001",
+      "source_doc": "1706.03762v7.pdf",
+      "location": "page 1",
+      "type": "text",
+      "preview": "Provided proper attribution is provided, Google hereby grants permission to reproduce the "
+    },
+    {
+      "chunk_id": "1706.03762v7_0032",
+      "source_doc": "1706.03762v7.pdf",
+      "location": "page 11",
+      "type": "text",
+      "preview": "[23] Minh-Thang Luong, Quoc V. Le, Ilya Sutskever, Oriol Vinyals, and Lukasz Kaiser. Multi"
+    },
+    {
+      "chunk_id": "1706.03762v7_0035",
+      "source_doc": "1706.03762v7.pdf",
+      "location": "page 12",
+      "type": "text",
+      "preview": "[40] Muhua Zhu, Yue Zhang, Wenliang Chen, Min Zhang, and Jingbo Zhu. Fast and accurate shi"
+    },
+    {
+      "chunk_id": "1803.11175v2_0020",
+      "source_doc": "1803.11175v2.pdf",
+      "location": "page 6",
+      "type": "text",
+      "preview": "Both the transformer and DAN based universal en- coding models provide sentence level embe"
+    },
+    {
+      "chunk_id": "2005.11401v4_0001",
+      "source_doc": "2005.11401v4.pdf",
+      "location": "page 1",
+      "type": "text",
+      "preview": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks Patrick Lewis†‡, Ethan Pe"
+    },
+    {
+      "chunk_id": "2005.11401v4_0024",
+      "source_doc": "2005.11401v4.pdf",
+      "location": "page 6",
+      "type": "text",
+      "preview": "Table 2 shows our results on FEVER. For 3-way classiﬁcation, RAG scores are within 4.3% of"
+    },
+    {
+      "chunk_id": "2005.11401v4_0055",
+      "source_doc": "2005.11401v4.pdf",
+      "location": "page 15",
+      "type": "text",
+      "preview": "generation models for dialogue. In Proceedings of the 2018 EMNLP Workshop SCAI: The 2nd In"
+    },
+    {
+      "chunk_id": "2402.19473v6_0112",
+      "source_doc": "2402.19473v6.pdf",
+      "location": "page 21",
+      "type": "text",
+      "preview": "and synthetic data for few-shot table-based question answering,” in NAACL, 2022. [292] W. "
+    },
+    {
+      "chunk_id": "2501.09136v4_0001",
+      "source_doc": "2501.09136v4.pdf",
+      "location": "page 1",
+      "type": "text",
+      "preview": "AGENTIC RETRIEVAL-AUGMENTED GENERATION: A SURVEY ON AGENTIC RAG Aditi Singh Department of "
+    },
+    {
+      "chunk_id": "2501.09136v4_0032",
+      "source_doc": "2501.09136v4.pdf",
+      "location": "page 15",
+      "type": "text",
+      "preview": "• Dynamic Routing: The agent evaluates each query in real-time, selecting the most appropr"
+    },
+    {
+      "chunk_id": "2501.09136v4_0093",
+      "source_doc": "2501.09136v4.pdf",
+      "location": "page 38",
+      "type": "text",
+      "preview": "[37] Zhili Shen, Chenxin Diao, Pavlos Vougiouklis, Pascual Merita, Shriram Piramanayagam, "
+    },
+    {
+      "chunk_id": "Collobert-2011_0001",
+      "source_doc": "Collobert-2011.docx",
+      "location": "start of document",
+      "type": "text",
+      "preview": "Journal of Machine Learning Research 12 (2011) 2493-2537\tSubmitted 1/10; Revised 11/10; Pu"
+    },
+    {
+      "chunk_id": "Collobert-2011_0002",
+      "source_doc": "Collobert-2011.docx",
+      "location": "start of document",
+      "type": "table",
+      "preview": "| Ronan Collobert∗ | RONAN@COLLOBERT.COM | | --- | --- | | Jason Weston† | JWESTON@GOOGLE."
+    },
+    {
+      "chunk_id": "Collobert-2011_0045",
+      "source_doc": "Collobert-2011.docx",
+      "location": "The Networks > Supervised Benchmark Results",
+      "type": "table",
+      "preview": "| Approach | POS (PWA) | Chunking (F1) | NER (F1) | SRL (F1) | | --- | --- | --- | --- | -"
+    },
+    {
+      "chunk_id": "Collobert-2011_0049",
+      "source_doc": "Collobert-2011.docx",
+      "location": "The Networks > Supervised Benchmark Results",
+      "type": "table",
+      "preview": "| FRANCE | JESUS | XBOX | REDDISH | SCRATCHED | MEGABITS | | --- | --- | --- | --- | --- |"
+    },
+    {
+      "chunk_id": "Collobert-2011_0067",
+      "source_doc": "Collobert-2011.docx",
+      "location": "Lots of Unlabeled Data > Semi-supervised Benchmark Results",
+      "type": "table",
+      "preview": "| Approach | POS (PWA) | CHUNK (F1) | NER (F1) | SRL (F1) | | --- | --- | --- | --- | --- "
+    },
+    {
+      "chunk_id": "Collobert-2011_0082",
+      "source_doc": "Collobert-2011.docx",
+      "location": "The Temptation",
+      "type": "table",
+      "preview": "| Approach | POS (PWA) | CHUNK (F1) | NER (F1) | SRL | | --- | --- | --- | --- | --- | | B"
+    },
+    {
+      "chunk_id": "Collobert-2011_0088",
+      "source_doc": "Collobert-2011.docx",
+      "location": "The Temptation > Ensembles",
+      "type": "table",
+      "preview": "| Approach | POS (PWA) | CHUNK (F1) | NER (F1) | | --- | --- | --- | --- | | Benchmark Sys"
+    },
+    {
+      "chunk_id": "Collobert-2011_0093",
+      "source_doc": "Collobert-2011.docx",
+      "location": "The Temptation > Parsing",
+      "type": "text",
+      "preview": "Experiments were performed using the LM2 language model using the same network archi-tectu"
+    },
+    {
+      "chunk_id": "Collobert-2011_0108",
+      "source_doc": "Collobert-2011.docx",
+      "location": "The Temptation > Engineering a Sweet Spot",
+      "type": "table",
+      "preview": "| POS System | RAM (MB) | Time (s) | | --- | --- | --- | | Toutanova et al. (2003) | 800 |"
+    },
+    {
+      "chunk_id": "Collobert-2011_0109",
+      "source_doc": "Collobert-2011.docx",
+      "location": "The Temptation > Engineering a Sweet Spot",
+      "type": "table",
+      "preview": "| SRL System | RAM (MB) Time (s) | | --- | --- | | Koomen et al. (2005) | 3400 6253 | | SE"
+    },
+    {
+      "chunk_id": "Collobert-2011_0113",
+      "source_doc": "Collobert-2011.docx",
+      "location": "Critical Discussion",
+      "type": "text",
+      "preview": "the number of examples. Most of the neural network technology necessary for our work has b"
+    },
+    {
+      "chunk_id": "Collobert-2011_0117",
+      "source_doc": "Collobert-2011.docx",
+      "location": "Appendix A. Neural Network Gradients",
+      "type": "text",
+      "preview": "with (19), given the gradient coming from its output C/ f l . To perform the backpropaga"
+    },
+    {
+      "chunk_id": "Collobert-2011_0122",
+      "source_doc": "Collobert-2011.docx",
+      "location": "Appendix A. Neural Network Gradients > HardTanh Layer",
+      "type": "text",
+      "preview": "HardTanh Layer 0\totherwise Given a vector f l−1, and the definition of the HardTanh (5) we"
+    },
+    {
+      "chunk_id": "K16-1002_0028",
+      "source_doc": "K16-1002.pdf",
+      "location": "page 7",
+      "type": "text",
+      "preview": "Table 6: Greedily decoded sentences from a model with 75% word keep probability, sampling "
+    },
+    {
+      "chunk_id": "K16-1002_0046",
+      "source_doc": "K16-1002.pdf",
+      "location": "page 12",
+      "type": "text",
+      "preview": "ative image modeling using spatial LSTMs. In Proc. NIPS. Oriol Vinyals, Alexander Toshev, "
+    },
+    {
+      "chunk_id": "P02-1040_0003",
+      "source_doc": "P02-1040.docx",
+      "location": "BLEU: a Method for Automatic Evaluation of Machine Translation > Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu",
+      "type": "text",
+      "preview": "Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu IBM T. J. Watson Research Cent"
+    },
+    {
+      "chunk_id": "P02-1040_0021",
+      "source_doc": "P02-1040.docx",
+      "location": "BLEU: a Method for Automatic Evaluation of Machine Translation > The Baseline BLEU Metric > 2.2.2\tSentence brevity penalty",
+      "type": "table",
+      "preview": "| S1 | S2 | S3 | H1 | H2 | | --- | --- | --- | --- | --- | | 0.0527 | 0.0829 | 0.0930 | 0."
+    },
+    {
+      "chunk_id": "P02-1040_0028",
+      "source_doc": "P02-1040.docx",
+      "location": "BLEU: a Method for Automatic Evaluation of Machine Translation > The Human Evaluation > Monolingual group pairwise judgments",
+      "type": "table",
+      "preview": "|  | 0 |  |  |  |  | | --- | --- | --- | --- | --- | --- | |  |  | S2-S1 | S3-S2 | H1-S3 |"
+    },
+    {
+      "chunk_id": "s41598-026-74685-z_reference_0015",
+      "source_doc": "s41598-026-74685-z_reference.docx",
+      "location": "Results and discussion > Rule based algorithm for 2D detection",
+      "type": "text",
+      "preview": "Rule based algorithm for 2D detection The RGB intensity contrast associated with the inter"
+    },
+    {
+      "chunk_id": "s41598-026-74685-z_reference_0040",
+      "source_doc": "s41598-026-74685-z_reference.docx",
+      "location": "Results and discussion > Model inference and performance analysis > ResNet18 inference performance",
+      "type": "text",
+      "preview": "Examples of misclassified images were generally difficult even for human observers to inte"
+    },
+    {
+      "chunk_id": "s41598-026-74685-z_reference_0043",
+      "source_doc": "s41598-026-74685-z_reference.docx",
+      "location": "Results and discussion > Model inference and performance analysis > ResNet18 inference performance",
+      "type": "text",
+      "preview": "Table 2 shows that ResNet18 outperformed the other models, achieving the highest accuracy,"
+    },
+    {
+      "chunk_id": "s41598-026-74685-z_reference_0056",
+      "source_doc": "s41598-026-74685-z_reference.docx",
+      "location": "Authors and Affiliations",
+      "type": "text",
+      "preview": "Authors and Affiliations Minwook Kim1 · Naesung Lee1 · Yongho Seo1 Naesung Lee nslee@sejon"
+    },
+    {
+      "chunk_id": "s41598-026-75362-x_reference_0062",
+      "source_doc": "s41598-026-75362-x_reference.docx",
+      "location": "Results and performance evaluation > Detection accuracy",
+      "type": "table",
+      "preview": "| Table 7 Multi dataset accu- | Dataset | Centralized IDS (%) | Thread-based IDS (%) | CA-"
+    },
+    {
+      "chunk_id": "s41598-026-75362-x_reference_0063",
+      "source_doc": "s41598-026-75362-x_reference.docx",
+      "location": "Results and performance evaluation > Detection accuracy",
+      "type": "text",
+      "preview": "IDSs, which were reportedly lower than 98%. This supports the fact that the concurrency-co"
+    },
+    {
+      "chunk_id": "s41598-026-75362-x_reference_0070",
+      "source_doc": "s41598-026-75362-x_reference.docx",
+      "location": "Results and performance evaluation > Latency",
+      "type": "table",
+      "preview": "| Table 10 End-to-end | Model | Avg latency (ms) | 95th %ile (ms) | 99th %ile (ms) | | ---"
+    },
+    {
+      "chunk_id": "s41598-026-75362-x_reference_0089",
+      "source_doc": "s41598-026-75362-x_reference.docx",
+      "location": "Authors and Affiliations",
+      "type": "text",
+      "preview": "Authors and Affiliations R. Kanimozhi1 · V. Padmavathi2 · M. Latha3 R. Kanimozhi kanivedha"
+    },
+    {
+      "chunk_id": "slidsahre-file (1)_0007",
+      "source_doc": "slidsahre-file (1).pptx",
+      "location": "slide 7",
+      "type": "text",
+      "preview": "Slide title: Neural Network  - A neural network is a system of interconnected artificial \""
+    },
+    {
+      "chunk_id": "slidsahre-file (1)_0010",
+      "source_doc": "slidsahre-file (1).pptx",
+      "location": "slide 8",
+      "type": "text",
+      "preview": "- Next stage: a stack labeled \"(C2) 6 feature maps\". Dotted lines show convolutional conne"
+    },
+    {
+      "chunk_id": "slidsahre-file (1)_0021",
+      "source_doc": "slidsahre-file (1).pptx",
+      "location": "slide 18",
+      "type": "text",
+      "preview": "Slide title: (none)  - THANK YOU !   Image: a blue rectangle containing a yellow cartoon \""
+    },
+    {
+      "chunk_id": "slidsahre-file (2)_0005",
+      "source_doc": "slidsahre-file (2).pptx",
+      "location": "slide 4",
+      "type": "text",
+      "preview": "- Under DEEP LEARNING: an icon of a document or screen with a silhouette of a cat and a ma"
+    },
+    {
+      "chunk_id": "slidsahre-file (3)_0002",
+      "source_doc": "slidsahre-file (3).pptx",
+      "location": "slide 2",
+      "type": "text",
+      "preview": "Slide title: What is Machine Learning  - Machine learning is an application of artificial "
+    },
+    {
+      "chunk_id": "slidsahre-file (3)_0009",
+      "source_doc": "slidsahre-file (3).pptx",
+      "location": "slide 9",
+      "type": "text",
+      "preview": "Slide title: Special thanks....  Special thanks....  To Boston Institute of Analytics™ for"
+    },
+    {
+      "chunk_id": "slidsahre-file_0005",
+      "source_doc": "slidsahre-file.pptx",
+      "location": "slide 6",
+      "type": "text",
+      "preview": "Slide title: Applications Of Computer vision :  - Security - Human behaviour analysis - Op"
+    },
+    {
+      "chunk_id": "slidsahre-file_0008",
+      "source_doc": "slidsahre-file.pptx",
+      "location": "slide 9",
+      "type": "text",
+      "preview": "Slide title: (none)  - Window title (top bar): CVcourse [D:\\CVcourse] - ...\\23 face and ey"
+    },
+    {
+      "chunk_id": "W96-0213_0023",
+      "source_doc": "W96-0213.pdf",
+      "location": "page 10",
+      "type": "text",
+      "preview": "T°tal W°rd Accuracy I Unkn°wn W°rd Accuracy 1 9 6 . 6 3 % 85.56% Sentence AccuracY47.51% I"
+    }
+  ]
+}

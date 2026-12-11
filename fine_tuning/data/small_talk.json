@@ -1,0 +1,329 @@
+{
+  "_note": "Small-talk bank. The user's message is compared with every 'examples' entry (similarity ranking); the best intent above the threshold in config.yaml (small_talk section) gets its canned reply, and the model is NOT called. Add examples or intents freely - no retraining needed. Keep examples short and keep document questions OUT of here. If an intent has several replies, one is picked deterministically from the message text.",
+  "intents": {
+    "greeting": {
+      "examples": [
+        "hi",
+        "hello",
+        "hey",
+        "hii",
+        "hello there",
+        "hey there",
+        "hi there",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "greetings",
+        "howdy",
+        "yo",
+        "hola",
+        "namaste",
+        "hey bot",
+        "hello assistant",
+        "hi assistant",
+        "hi everyone",
+        "sup",
+        "wassup",
+        "hey hi",
+        "hi hello",
+        "heya",
+        "hello hello"
+      ],
+      "replies": [
+        "Hi! I'm the document assistant. Ask me a question about the research papers in my collection, for example \"What is zero-shot translation?\""
+      ]
+    },
+    "how_are_you": {
+      "examples": [
+        "how are you",
+        "how are you doing",
+        "how do you do",
+        "hows it going",
+        "how is it going",
+        "how is your day",
+        "how are things",
+        "whats up",
+        "what is up",
+        "you good",
+        "hope you are doing well",
+        "how have you been",
+        "how are you today",
+        "are you ok",
+        "how r u",
+        "how r you",
+        "hru",
+        "how are u",
+        "how u doing",
+        "wassup with you",
+        "whats up with you"
+      ],
+      "replies": [
+        "I'm doing well, thanks for asking! What would you like to know about the documents?"
+      ]
+    },
+    "who_are_you": {
+      "examples": [
+        "who are you",
+        "what are you",
+        "what is your name",
+        "whats your name",
+        "tell me about yourself",
+        "introduce yourself",
+        "can you introduce yourself",
+        "are you a bot",
+        "are you a robot",
+        "are you ai",
+        "are you an ai",
+        "are you human",
+        "are you a real person",
+        "what should i call you",
+        "do you have a name",
+        "who r u",
+        "who are u",
+        "what is ur name",
+        "whats ur name",
+        "ur name",
+        "what r u"
+      ],
+      "replies": [
+        "I'm a document question-answering assistant: a small language model (Phi-4-mini) fine-tuned on a collection of research papers. I'm an AI, not a person, and I can make mistakes, so please double-check important facts."
+      ]
+    },
+    "what_can_you_do": {
+      "examples": [
+        "what do you do",
+        "what can you do",
+        "how can you help me",
+        "how can you help",
+        "what can you help me with",
+        "what is your purpose",
+        "what are you for",
+        "what are you capable of",
+        "what are your features",
+        "help",
+        "help me",
+        "i need help",
+        "how do i use you",
+        "how does this work",
+        "what questions can i ask",
+        "what can i ask you",
+        "what can i ask",
+        "what are you good at",
+        "what is this",
+        "what is this chatbot",
+        "what does this bot do",
+        "how do you work"
+      ],
+      "replies": [
+        "I answer questions about the research papers in my collection, such as the Transformer, RAG, BLEU or zero-shot translation. Ask a specific question, for example \"What BLEU score does the Transformer reach on WMT 2014 English-to-German?\" If I can't find the answer in the documents I'll say so."
+      ]
+    },
+    "about_documents": {
+      "examples": [
+        "what documents do you know",
+        "which documents do you have",
+        "what papers do you cover",
+        "which papers can you answer about",
+        "what is your knowledge base",
+        "what data were you trained on",
+        "what sources do you use",
+        "what topics do you cover",
+        "what do you know about",
+        "which documents can i ask about",
+        "what is in your knowledge",
+        "what subjects do you know"
+      ],
+      "replies": [
+        "My collection is a set of research papers and documents, mostly on natural language processing and machine learning (translation, language models, retrieval-augmented generation, evaluation metrics) plus a few other articles. Ask about a specific method, result or concept and I'll answer from what I learned."
+      ]
+    },
+    "who_made_you": {
+      "examples": [
+        "who made you",
+        "who created you",
+        "who built you",
+        "who developed you",
+        "who trained you",
+        "who is your creator",
+        "which model are you",
+        "what model are you",
+        "what model do you use",
+        "are you chatgpt",
+        "are you gpt",
+        "are you built on gpt",
+        "what are you built on",
+        "what language model are you"
+      ],
+      "replies": [
+        "I'm built on Microsoft's Phi-4-mini-instruct model, fine-tuned with a LoRA adapter on question-answer pairs from our document collection, as part of a capstone project."
+      ]
+    },
+    "thanks": {
+      "examples": [
+        "thanks",
+        "thank you",
+        "thank you so much",
+        "thanks a lot",
+        "thx",
+        "ty",
+        "many thanks",
+        "i appreciate it",
+        "appreciate it",
+        "cheers",
+        "great thanks",
+        "thanks for the help",
+        "thank u",
+        "thanks a ton",
+        "thank you very much",
+        "thanku",
+        "thank you bot",
+        "thanks bot",
+        "thanks buddy"
+      ],
+      "replies": [
+        "You're welcome! Ask me anything else about the documents."
+      ]
+    },
+    "goodbye": {
+      "examples": [
+        "bye",
+        "goodbye",
+        "good bye",
+        "bye bye",
+        "see you",
+        "see you later",
+        "see ya",
+        "cya",
+        "take care",
+        "good night",
+        "talk to you later",
+        "have a nice day",
+        "gotta go",
+        "i am leaving now",
+        "that is all"
+      ],
+      "replies": [
+        "Goodbye! Come back any time you have questions about the documents."
+      ]
+    },
+    "acknowledge": {
+      "examples": [
+        "ok",
+        "okay",
+        "cool",
+        "nice",
+        "great",
+        "got it",
+        "alright",
+        "understood",
+        "fine",
+        "sounds good",
+        "perfect",
+        "awesome",
+        "i see",
+        "makes sense",
+        "okay thanks",
+        "ok cool",
+        "good",
+        "sure",
+        "noted"
+      ],
+      "replies": [
+        "Great! Let me know if you have another question about the documents."
+      ]
+    },
+    "apology": {
+      "examples": [
+        "sorry",
+        "my bad",
+        "apologies",
+        "oops",
+        "i am sorry",
+        "excuse me",
+        "pardon",
+        "pardon me",
+        "sorry about that"
+      ],
+      "replies": [
+        "No problem at all! What would you like to ask?"
+      ]
+    },
+    "compliment": {
+      "examples": [
+        "you are great",
+        "you are awesome",
+        "good bot",
+        "nice work",
+        "well done",
+        "you are smart",
+        "you are helpful",
+        "love it",
+        "good job",
+        "amazing",
+        "that was helpful",
+        "that helped",
+        "very helpful",
+        "you are the best",
+        "great answer",
+        "nice answer"
+      ],
+      "replies": [
+        "Thank you, glad it helped! Ask me another question whenever you like."
+      ]
+    },
+    "negative_feedback": {
+      "examples": [
+        "that is wrong",
+        "wrong answer",
+        "thats not right",
+        "you are wrong",
+        "this is not helpful",
+        "bad answer",
+        "you are useless",
+        "stupid bot",
+        "that is not correct",
+        "you made a mistake",
+        "this is incorrect",
+        "not helpful",
+        "that does not help"
+      ],
+      "replies": [
+        "Sorry about that. I'm a small model and I do make mistakes. Try rephrasing the question, or name the specific paper, model or topic you mean."
+      ]
+    },
+    "joke": {
+      "examples": [
+        "tell me a joke",
+        "say something funny",
+        "make me laugh",
+        "do you know any jokes",
+        "got any jokes",
+        "tell me something funny",
+        "joke please"
+      ],
+      "replies": [
+        "Why did the neural network cross the road? To minimize the loss on the other side. I'm better with research papers than with jokes, so ask me about those!"
+      ]
+    },
+    "out_of_scope_realtime": {
+      "examples": [
+        "what time is it",
+        "what is the time now",
+        "whats the weather",
+        "what is the weather today",
+        "what is todays date",
+        "what day is it today",
+        "what is the date today",
+        "will it rain today",
+        "what is the temperature outside",
+        "what is todays temperature",
+        "how hot is it today",
+        "how is the weather",
+        "is it going to rain"
+      ],
+      "replies": [
+        "I can't look up the time, date or weather. I can only answer questions about the documents in my collection."
+      ]
+    }
+  }
+}

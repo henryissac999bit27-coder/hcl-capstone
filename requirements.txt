@@ -1,0 +1,10 @@
+# core (laptop or Colab)
+pyyaml
+python-dotenv
+requests
+pydantic>=2
+fastapi
+uvicorn
+pymupdf
+python-docx
+python-pptx

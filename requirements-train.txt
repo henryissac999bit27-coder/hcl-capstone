@@ -1,0 +1,8 @@
+# GPU side (Colab / Kaggle). Install after requirements.txt
+torch
+transformers
+accelerate
+bitsandbytes
+peft
+trl
+datasets

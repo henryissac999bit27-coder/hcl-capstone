@@ -1,0 +1,63 @@
+{
+  "version": "v2",
+  "created_utc": "2026-12-04T16:30:15+00:00",
+  "split_by": "chunk",
+  "val_fraction": 0,
+  "seed": 42,
+  "total": {
+    "pairs": 2410,
+    "abstention": 165,
+    "chunks": 702,
+    "documents": 20
+  },
+  "train": {
+    "pairs": 2410,
+    "abstention": 165,
+    "chunks": 702,
+    "documents": 20
+  },
+  "val": {
+    "pairs": 0,
+    "abstention": 0,
+    "chunks": 0,
+    "documents": 0
+  },
+  "abstention_share_pct": 6.8,
+  "per_document": {
+    "1611.04558v2.pdf": 159,
+    "1706.03762v7.pdf": 98,
+    "1803.11175v2.pdf": 43,
+    "1907.11692v1.pdf": 65,
+    "2005.11401v4.pdf": 148,
+    "2020.acl-main.442.pdf": 133,
+    "2402.19473v6.pdf": 309,
+    "2501.09136v4.pdf": 315,
+    "Collobert-2011.docx": 266,
+    "J18-1006.docx": 21,
+    "K16-1002.pdf": 130,
+    "P02-1040.docx": 95,
+    "s41598-026-74685-z_reference.docx": 184,
+    "s41598-026-75362-x_reference.docx": 256,
+    "slidsahre-file (1).pptx": 60,
+    "slidsahre-file (2).pptx": 12,
+    "slidsahre-file (3).pptx": 7,
+    "slidsahre-file (4).pptx": 32,
+    "slidsahre-file.pptx": 15,
+    "W96-0213.pdf": 62
+  },
+  "per_style": {
+    "factual": 442,
+    "reworded": 449,
+    "why_how": 480,
+    "full_sentence": 455,
+    "short": 413,
+    "abstention": 165,
+    "table": 6
+  },
+  "avg_question_chars": 100.5,
+  "avg_answer_chars": 71.8,
+  "generator_models": [
+    "azure:gpt-5-mini"
+  ],
+  "qa_provider": "azure"
+}

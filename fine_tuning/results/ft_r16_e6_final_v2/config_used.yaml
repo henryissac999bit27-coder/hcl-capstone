@@ -1,0 +1,154 @@
+paths:
+  corpus_dir: ../corpus/files
+  manifest: ../corpus/corpus_manifest.json
+  parsed_dir: ../data/parsed
+  slm_config: ../common/slm_config.yaml
+  golden_dev: ../golden/golden_dev.jsonl
+  cache_dir: data/cache
+  chunks_file: data/chunks.jsonl
+  qa_raw_file: data/qa_raw.jsonl
+  qa_abstain_file: data/qa_abstain.jsonl
+  qa_filtered_file: data/qa_filtered.jsonl
+  qa_rejected_file: data/qa_rejected.jsonl
+  usage_file: data/usage.json
+  dataset_dir: data/datasets
+  results_dir: results
+chunking:
+  max_chars: 1500
+  min_chars: 40
+qa_generation:
+  provider: azure
+  providers:
+    azure:
+      type: azure
+      endpoint: https://henry-capstone-openai.openai.azure.com
+      deployment: gpt-5-mini
+      api_version: v1
+      api_key_env: AZURE_OPENAI_API_KEY
+      token_param: max_completion_tokens
+      send_temperature: false
+      extra_params:
+        reasoning_effort: low
+    groq:
+      base_url: https://api.groq.com/openai/v1
+      model: openai/gpt-oss-120b
+      api_key_env: GROQ_API_KEY
+      extra_params:
+        reasoning_effort: low
+    gemini:
+      base_url: https://generativelanguage.googleapis.com/v1beta/openai
+      model: gemini-2.5-flash
+      api_key_env: GEMINI_API_KEY
+    openrouter:
+      base_url: https://openrouter.ai/api/v1
+      model: meta-llama/llama-3.3-70b-instruct:free
+      api_key_env: OPENROUTER_API_KEY
+  temperature: 0.3
+  gap_temperature: 0.7
+  max_tokens: 4000
+  min_interval_s: 0.5
+  concurrency: 4
+  max_pairs_per_chunk: 5
+  chars_per_pair: 250
+  min_chunk_chars: 150
+  target_total_pairs:
+  - 1500
+  - 3000
+  styles:
+  - name: factual
+    applies_to:
+    - text
+    - table
+    instruction: Ask a direct factual question whose answer is a specific fact, number
+      or name stated in the passage.
+  - name: reworded
+    applies_to:
+    - text
+    - table
+    instruction: Ask a question in everyday wording that does NOT copy phrases from
+      the passage.
+  - name: why_how
+    applies_to:
+    - text
+    instruction: Ask a why/how question answered by a reason or process that the passage
+      actually states.
+  - name: table
+    applies_to:
+    - table
+    instruction: 'Ask a question in plain language answered by reading the table:
+      a lookup, a comparison or one simple calculation. Say what the numbers MEASURE
+      (never just cell labels like ''H1-S3''), and give the exact value and what it
+      refers to in the answer.'
+  - name: short
+    applies_to:
+    - text
+    - table
+    instruction: Ask a question whose answer is only 1-5 words (a name, number or
+      term). The answer must be just those words.
+  - name: full_sentence
+    applies_to:
+    - text
+    - table
+    instruction: Ask a question whose answer is one complete, self-contained sentence.
+budget:
+  max_cost_usd: 15
+  warn_at_fraction: 0.8
+  price_per_1m_tokens:
+    input: 0.25
+    output: 2.0
+vision:
+  enabled: true
+  text_threshold_chars: 80
+  max_images_per_slide: 3
+  min_image_pixels: 90000
+  min_image_bytes: 3000
+  max_image_side: 1600
+  image_detail: high
+  max_tokens: 4000
+abstention:
+  ratio: 0.07
+  answer: I could not find this in the documents.
+  questions_per_call: 2
+  max_detail_overlap: 0.6
+filter:
+  min_answer_overlap: 0.5
+  near_dup_jaccard: 0.8
+  leakage_jaccard: 0.8
+  max_answer_chars: 600
+  llm_check: true
+review:
+  fraction: 0.1
+  seed: 42
+dataset:
+  version: v2
+  split_by: chunk
+  val_fraction: 0.1
+  seed: 42
+training:
+  run_name: ft_r16_e6_final_v2
+  adapter_dir: adapters
+  epochs: 6
+  learning_rate: 0.0002
+  batch_size: 4
+  grad_accum: 4
+  eval_batch_size: 8
+  lora:
+    r: 16
+    alpha: 32
+    dropout: 0.05
+    target_modules: all-linear
+  max_seq_len: 2048
+  use_4bit: true
+  warmup_ratio: 0.03
+  lr_scheduler: cosine
+  weight_decay: 0.0
+  max_grad_norm: 0.3
+  logging_steps: 5
+  eval_steps: 25
+  early_stopping_patience: 4
+  keep_best: false
+  seed: 42
+  dry_run:
+    steps: 20
+    train_examples: 160
+    val_examples: 40

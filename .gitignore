@@ -1,0 +1,23 @@
+# secrets
+.env
+# environments / caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# model weights and trained adapters (too big; see fine_tuning/adapters/README.md)
+*.safetensors
+*.bin
+*.pt
+*.gguf
+fine_tuning/adapters/*
+!fine_tuning/adapters/README.md
+# runtime data: user accounts, chats, feedback, logs, API cache
+fine_tuning/data/app/
+fine_tuning/data/feedback/
+fine_tuning/data/cache/
+fine_tuning/logs/
+*.db
+# downloaded tools
+fine_tuning/windows/*.exe

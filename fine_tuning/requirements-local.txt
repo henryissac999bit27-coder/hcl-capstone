@@ -1,0 +1,14 @@
+# Extra packages for running the fine-tuned model locally (Windows laptop). Install AFTER the CUDA build of torch:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124      (check pytorch.org for your CUDA version)
+#   pip install -r requirements-local.txt
+transformers
+peft
+accelerate
+bitsandbytes>=0.43        # first versions with native Windows support
+huggingface_hub
+fastapi
+uvicorn
+pyyaml
+requests
+# optional: embedding-based small talk (runs on the CPU, ~90 MB download). Without it the n-gram matcher is used.
+# sentence-transformers

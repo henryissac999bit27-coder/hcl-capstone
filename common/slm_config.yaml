@@ -1,0 +1,23 @@
+# SHARED SLM + generation settings  (DECISIONS #1 and #2)
+# Every system (base, fine-tuned, agentic RAG, RAG-on-top) reads THIS file.
+# Fill in after the selection test (fine_tuning/scripts/slm_selection_test.py), record the reason in
+# DECISIONS.md, then FREEZE. The system prompt below is also used to build the training data.
+model:
+  name: "microsoft/Phi-4-mini-instruct"   # chosen after the 10-prompt selection test (provisional until the QLoRA dry run)
+  revision: cfbefacb99257ffa30c83adab238a50856ac3083       # PASTE the commit code here: HfApi().model_info("microsoft/Phi-4-mini-instruct").sha
+  precision: "4bit"    # fp16 | bf16 | 4bit  -> use the SAME in every system
+  device_map: "auto"
+  adapter_path: null   # LoRA adapter folder (only for the fine-tuned systems)
+
+generation:
+  temperature: 0.0     # 0 => greedy decoding
+  max_new_tokens: 512
+  top_p: 1.0
+  repetition_penalty: 1.0
+  seed: 42
+  enable_thinking: false   # switch off 'thinking' mode if the chat template has one (same for all systems)
+
+system_prompt: |
+  You are a helpful assistant that answers questions about a set of documents.
+  Answer concisely and only with information you are confident about.
+  If you do not know the answer, say: "I could not find this in the documents."

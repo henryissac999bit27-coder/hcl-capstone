@@ -1,0 +1,238 @@
+# Project A config - a new experiment should need ONLY a change in this file.
+# Relative paths are resolved from this file's folder (fine_tuning/).
+paths:
+  corpus_dir: ../corpus/files
+  manifest: ../corpus/corpus_manifest.json
+  parsed_dir: ../data/parsed            # Sivaselvan's parser output (<file>.json); used automatically when present
+  slm_config: ../common/slm_config.yaml # system prompt for the training data comes from here
+  golden_dev: ../golden/golden_dev.jsonl
+  cache_dir: data/cache                 # every API response is cached here (never pay twice)
+  chunks_file: data/chunks.jsonl
+  qa_raw_file: data/qa_raw.jsonl        # step qa      : all pairs as the LLM wrote them
+  qa_abstain_file: data/qa_abstain.jsonl  # step abstain : questions the documents do NOT answer
+  qa_filtered_file: data/qa_filtered.jsonl   # step filter : pairs that passed
+  qa_rejected_file: data/qa_rejected.jsonl   # step filter : pairs removed, with the reason
+  usage_file: data/usage.json           # running total of tokens / estimated cost over ALL runs
+  dataset_dir: data/datasets            # step build  : train/val JSONL + stats
+  results_dir: results
+
+chunking:                                # fallback extractor only (until Sivaselvan's parser is ready)
+  max_chars: 1500
+  min_chars: 40
+
+# ---------------------------------------------------------------- QA generation (Phase 1)
+qa_generation:
+  provider: azure                        # azure | groq | gemini | openrouter  (note it in DECISIONS.md)
+  providers:
+    azure:                               # Azure OpenAI (student credits). Check endpoint + deployment name in the portal
+      type: azure
+      endpoint: "https://henry-capstone-openai.openai.azure.com"
+      deployment: "gpt-5-mini"           # EXACTLY the name you gave the deployment in Foundry
+      api_version: "v1"
+      api_key_env: AZURE_OPENAI_API_KEY
+      token_param: max_completion_tokens
+      send_temperature: false            # gpt-5.x reasoning models accept only the default temperature
+      extra_params: {reasoning_effort: low}   # delete this line if Azure rejects it; use {} for gpt-4.1
+    groq:       {base_url: "https://api.groq.com/openai/v1", model: "openai/gpt-oss-120b", api_key_env: GROQ_API_KEY, extra_params: {reasoning_effort: low}}
+    gemini:     {base_url: "https://generativelanguage.googleapis.com/v1beta/openai", model: "gemini-2.5-flash", api_key_env: GEMINI_API_KEY}
+    openrouter: {base_url: "https://openrouter.ai/api/v1", model: "meta-llama/llama-3.3-70b-instruct:free", api_key_env: OPENROUTER_API_KEY}
+  temperature: 0.3
+  gap_temperature: 0.7                   # used by `--gaps` so a retry gives different questions
+  max_tokens: 4000                       # reasoning models need room to think before the JSON
+  min_interval_s: 0.5                    # minimum pause between request starts (all threads together); use 2.0 on free tiers
+  concurrency: 4                         # parallel requests; use 1 on Groq/Gemini free tiers
+  max_pairs_per_chunk: 5                 # one call per chunk, one pair per style (5 styles apply to every chunk)
+  chars_per_pair: 250                    # a 500-char chunk gets 2 pairs, 1250+ chars get 5
+  min_chunk_chars: 150                   # shorter text chunks (titles, captions) are skipped
+  target_total_pairs: [1500, 3000]       # mentor's expected range; `coverage` reports whether you are inside
+
+  styles:                                # prompt fragments per style (the guide: factual, reworded, why/how, table, short, full sentence)
+    - {name: factual,       applies_to: [text, table], instruction: "Ask a direct factual question whose answer is a specific fact, number or name stated in the passage."}
+    - {name: reworded,      applies_to: [text, table], instruction: "Ask a question in everyday wording that does NOT copy phrases from the passage."}
+    - {name: why_how,       applies_to: [text],        instruction: "Ask a why/how question answered by a reason or process that the passage actually states."}
+    - {name: table,         applies_to: [table],       instruction: "Ask a question in plain language answered by reading the table: a lookup, a comparison or one simple calculation. Say what the numbers MEASURE (never just cell labels like 'H1-S3'), and give the exact value and what it refers to in the answer."}
+    - {name: short,         applies_to: [text, table], instruction: "Ask a question whose answer is only 1-5 words (a name, number or term). The answer must be just those words."}
+    - {name: full_sentence, applies_to: [text, table], instruction: "Ask a question whose answer is one complete, self-contained sentence."}
+
+# ---------------------------------------------------------------- spending cap (student credit!)
+budget:
+  max_cost_usd: 15                       # HARD STOP for all runs together (your credit is $100; expected total cost: a few dollars)
+  warn_at_fraction: 0.8                  # warning at 80% of the cap
+  price_per_1m_tokens: {input: 0.25, output: 2.00}   # gpt-5-mini Global Standard; check the Azure pricing page and adjust if it differs
+
+# ---------------------------------------------------------------- images: slides without text (step `describe`)
+vision:
+  enabled: true                          # uses the SAME provider/deployment as qa_generation (must accept images: Azure gpt-5-mini)
+  text_threshold_chars: 80               # a slide with less extractable text than this is described from its pictures
+  max_images_per_slide: 3
+  min_image_pixels: 90000                # images smaller than ~300x300 px (logos, icons) are ignored
+  min_image_bytes: 3000                  # ignore tiny files
+  max_image_side: 1600                   # pixels; bigger pictures are shrunk (cheaper, still readable)
+  image_detail: high                     # low | high | auto  (high = needed to read small slide text)
+  max_tokens: 4000
+
+# ---------------------------------------------------------------- abstention (5-10% of the data)
+abstention:
+  ratio: 0.07                            # share of the FINAL dataset
+  answer: "I could not find this in the documents."
+  questions_per_call: 2
+  max_detail_overlap: 0.6                # drop a question if some chunk already contains >= this share of its "missing detail" words
+
+# ---------------------------------------------------------------- quality filter
+filter:
+  min_answer_overlap: 0.5                # share of answer words that must appear in the chunk (text-overlap support check)
+  near_dup_jaccard: 0.8                  # near-duplicate questions inside one document
+  leakage_jaccard: 0.8                   # near-duplicate of a golden question => removed
+  max_answer_chars: 600
+  llm_check: true                        # LLM judge per chunk: supported? standalone? useful?  (one cheap call per chunk; cached)
+
+review:                                  # "manually read a random 10% and write down the most common errors"
+  fraction: 0.10
+  seed: 42
+
+# ---------------------------------------------------------------- dataset
+dataset:
+  version: v2                            # change when you rebuild with different settings
+  split_by: chunk                        # chunk | section | document  (never random by pair)
+  val_fraction: 0                        # 0 = NO validation split: the model is trained on ALL pairs (mentor, v2)
+  seed: 42
+
+# ---------------------------------------------------------------- prompt templates ({placeholders} are filled by the code)
+prompts:
+  slide_describe_system: |
+    You turn presentation slides into faithful text for a document search system. Be exact and never invent content.
+  slide_describe_user: |
+    This image is slide {slide_no} of the presentation file {source_file}. (If several images are given, they all belong to this one slide.)
+    Write a faithful text version of the slide so that questions can be answered from it later:
+    - Start with a line "Slide title: <title>" (write "Slide title: (none)" if there is no title).
+    - Transcribe ALL readable text, keeping the reading order and the bullet structure.
+    - Tables: write them as markdown tables with every row and number.
+    - Charts and diagrams: say what they show (type, axes, labels, series) and give every value or label you can read;
+      describe arrows and steps of diagrams in words.
+    - Do NOT guess unreadable text and do not add outside knowledge.
+    - Large grids or matrices of numbers (more than about 20 values): do NOT copy the values. Say how big the grid is, the range
+      of values and what it represents (for example "a 13x12 matrix of grayscale intensities from 0.0 to 1.0").
+    - Copy a number only if you can read every digit clearly. If in doubt, leave it out. Never correct or complete numbers yourself.
+    - Write each piece of text once; do not repeat the title as a bullet.
+    - If the slide is blank, or contains only a logo, a decorative picture or a 'thank you' / 'questions?' message,
+      reply with exactly: NO_CONTENT
+  qa_system: |
+    You create question-answer pairs for training a document question-answering assistant.
+    Use ONLY the passage you are given. Reply with a JSON list and nothing else.
+  qa_user: |
+    Source file: {source_file}
+    Document opening (use it ONLY to find the name of the paper, system or topic; do not ask about this opening text): {doc_context}
+    Section heading (only a heading, NOT the title of a paper): {section}
+    Passage:
+    """
+    {passage}
+    """
+
+    Write exactly {n} question-answer pairs, one for each of these styles:
+    {style_plan}
+
+    Rules:
+    - The answer must be fully supported by the passage; keep answers short (except in the full_sentence style).
+    - Every question must be complete on its own, as if asked about a library of many papers: name the specific
+      model, method, dataset or concept. NEVER write 'this paper', 'this study', 'this work', 'the passage',
+      'the text', 'the authors', 'the described/discussed system', 'according to the same ...' or refer to another question.
+    - Never write 'the system', 'the model', 'the approach', 'the method', 'the framework', 'the dataset', 'the baseline',
+      'the article' or 'the authors' on their own: use the real name (find it in the document opening), for example
+      'the CA-AI framework' or 'the Transformer'. A question like 'How many variants are described?' is NOT acceptable.
+    - Ask about CONTENT (methods, results, numbers, definitions, reasons), never about authors, affiliations,
+      emails, dates, page numbers, venues, titles or references.
+    - Do NOT ask about toy examples or illustrative scenarios quoted in the text (they are not findings), figure/table/section
+      numbers, URLs, file names, window titles, timestamps or incidental details inside photos and screenshots.
+    - Keep answers short (about 15 words at most), except in the full_sentence style (one sentence).
+    - The question must not contain its own answer.
+    - 'Why/how' questions are allowed ONLY if the passage states a reason or mechanism; never restate the question as the answer.
+    - Do not ask two questions about the same fact.
+    - If the passage has no useful content, return [].
+    Return ONLY a JSON list like [{"question": "...", "answer": "...", "style": "factual"}].
+  abstain_system: |
+    You write realistic user questions that a document collection can NOT answer. Reply with a JSON list and nothing else.
+  abstain_user: |
+    Source file: {source_file}
+    Document opening (use it ONLY to find the name of the paper, system or topic): {doc_context}
+    Section heading (only a heading): {section}
+    Passage:
+    """
+    {passage}
+    """
+
+    Write {n} questions that a user might plausibly ask about THIS topic (name the specific model, method or dataset)
+    but that the passage does NOT answer, because they ask for a specific fact, number or detail that is not stated
+    in it (for example a hyperparameter, a cost, a comparison with another system, or an experiment never mentioned).
+    Rules:
+    - The question must be complete on its own (no 'this paper', 'the passage', 'the text').
+    - It must really be unanswerable from the passage - never ask about anything the passage states.
+    - For each question also give "missing_detail": the few words naming the fact that is missing.
+    Return ONLY a JSON list like [{"question": "...", "missing_detail": "..."}].
+  quality_check_user: |
+    Passage:
+    """
+    {passage}
+    """
+
+    For each numbered question-answer pair, judge three things:
+    - supported: the answer is fully supported by the passage (not invented, not contradicted by it).
+    - standalone: the question is understandable WITHOUT seeing the passage and names the specific model, method, dataset or topic
+      it is about, so it would be unambiguous in a library of many papers. ("What does the system use?" or "How many variants are
+      described?" are NOT standalone.)
+    - useful: a real user of a document question-answering assistant could plausibly ask it to learn something about the document's
+      content. NOT useful: author names, titles, venues, figure/section numbers, URLs, file names, timestamps, window titles,
+      incidental details inside photos or screenshots, quoted toy example sentences, or cryptic abbreviations nobody would ask.
+    {pairs}
+    Return ONLY a JSON list with one object per pair, in order, like [{"supported": true, "standalone": true, "useful": false}].
+
+# ---------------------------------------------------------------- fine-tuning (QLoRA, Phase 3)
+# Run:  python main.py --step train --dry-run      (20 steps: checks memory + speed, saves nothing)
+#       python main.py --step train                (full run -> adapters/<run_name>/)
+#       python main.py --step train --set training.epochs=2 --set training.run_name=ft_r16_e2_v1   (experiments)
+training:
+  run_name: ft_r16_e6_final_v2                # name = lora rank, epochs, dataset version; change it for every experiment
+  adapter_dir: adapters                  # adapters/<run_name>/ holds adapter + config copy + logs + loss curve
+  epochs: 6
+  learning_rate: 2.0e-4
+  batch_size: 4                          # per device
+  grad_accum: 4                          # effective batch = 4 x 4 = 16
+  eval_batch_size: 8
+  lora: {r: 16, alpha: 32, dropout: 0.05, target_modules: all-linear}   # all-linear works for every model family (Phi uses fused qkv_proj)
+  max_seq_len: 2048
+  use_4bit: true                         # QLoRA; the base model is the one in common/slm_config.yaml (same name + revision)
+  warmup_ratio: 0.03
+  lr_scheduler: cosine
+  weight_decay: 0.0
+  max_grad_norm: 0.3
+  logging_steps: 5
+  eval_steps: 25                         # validation loss every 25 steps; the best checkpoint (lowest val loss) is kept
+  early_stopping_patience: 4             # stop when val loss has not improved for 4 evaluations (= memorising)
+  keep_best: false                      # true = keep the lowest-validation-loss checkpoint + early stopping; false = train ALL epochs and keep the final weights
+  seed: 42
+  dry_run: {steps: 20, train_examples: 160, val_examples: 40}
+
+# ---------------------------------------------------------------- small talk (served by api_server, before the model is called)
+# Greetings, thanks, "who are you?" ... are matched by similarity against data/small_talk.json and answered with a canned reply
+# (route "small_talk", 0 tokens). Anything below the threshold goes to the language model. Check with scripts/test_small_talk.py.
+small_talk:
+  enabled: true                          # or set the environment variable SMALL_TALK=0
+  backend: auto                          # auto = sentence-transformers if installed (CPU), else character n-grams | ngram | embed
+  bank_file: data/small_talk.json
+  threshold_ngram: 0.66
+  threshold_embed: 0.72                  # NOT yet tuned on real data: run scripts/test_small_talk.py --backend embed first
+  embed_model: sentence-transformers/all-MiniLM-L6-v2
+  max_words: 12                          # longer messages are never small talk
+
+# ---------------------------------------------------------------- guardrails (rules, run before and after the model)
+# Refuses jailbreak / role-play, requests for the hidden prompt, clearly harmful how-to requests; blocks answers that contain the
+# system prompt. Replies have route "guardrail". Test with scripts/test_guard.py. Environment switch: GUARD=0.
+guardrails:
+  enabled: true
+
+# ---------------------------------------------------------------- topic gate (refuses clearly off-topic questions before the model)
+# A question whose content words are mostly NOT found in the documents (weather, sports, places ...) gets "I could not find this in the
+# documents." (route "out_of_scope"). Check with scripts/test_scope_gate.py. Environment switch: SCOPE_GATE=0 (use it when measuring the bare model).
+scope_gate:
+  enabled: true
+  threshold: 0.6                         # share of the question's content words that must occur in the documents
+  min_df: 2                              # a word counts as "known" if it occurs in at least this many text pieces
