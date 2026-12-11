@@ -1,0 +1,2333 @@
+{
+  "metadata": {
+    "app": "AI-Pedia",
+    "generated_at": "2026-12-04T10:47:43.213112+00:00",
+    "total_pairs": 100,
+    "sampling_methods": [
+      "stratified_sampling",
+      "random_sampling"
+    ],
+    "counts_by_style": {
+      "factual": 20,
+      "short_qa": 20,
+      "usage": 40,
+      "smalltalk": 20
+    },
+    "percentages_by_style": {
+      "factual": 20.0,
+      "short_qa": 20.0,
+      "usage": 40.0,
+      "smalltalk": 20.0
+    },
+    "target_quotas_percent": {
+      "factual": 20.0,
+      "short_qa": 20.0,
+      "usage": 40.0,
+      "smalltalk": 20.0
+    },
+    "filtered": true,
+    "source_document_count": 20
+  },
+  "qa_pairs": [
+    {
+      "question": "How should a practitioner apply Hence several questions based on P02 1040?",
+      "answer": "In P02 1040 (passage 17), this concept is used as follows: Hence, several questions arise: Table 1: BLEU on 500 sentences Table 2: Paired t-statistics on 20 blocks Is the difference in BLEU metric reliable? [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "P02-1040.docx",
+      "passage": 17,
+      "word_count_question": 12,
+      "word_count_answer": 36,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply Hence several questions based on P02 1040?"
+        },
+        {
+          "role": "assistant",
+          "content": "In P02 1040 (passage 17), this concept is used as follows: Hence, several questions arise: Table 1: BLEU on 500 sentences Table 2: Paired t-statistics on 20 blocks Is the difference in BLEU metric reliable? [1]"
+        }
+      ],
+      "id": "qa-0001"
+    },
+    {
+      "question": "How should a practitioner apply Journal Personality Psychology based on document 1803.11175v2?",
+      "answer": "In document 1803.11175v2 (passage 23), this concept is used as follows: Journal of Personality and So- cial Psychology,, 83(1). [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "1803.11175v2.pdf",
+      "passage": 23,
+      "word_count_question": 12,
+      "word_count_answer": 20,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply Journal Personality Psychology based on document 1803.11175v2?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1803.11175v2 (passage 23), this concept is used as follows: Journal of Personality and So- cial Psychology,, 83(1). [1]"
+        }
+      ],
+      "id": "qa-0002"
+    },
+    {
+      "question": "In what style or context is CheckList provides framework applied according to 2020.acl main.442?",
+      "answer": "In 2020.acl main.442 (passage 39), this concept is used as follows: CheckList provides a framework for such techniques to sys- tematically evaluate these alongside a variety of other capabilities. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "2020.acl-main.442.pdf",
+      "passage": 39,
+      "word_count_question": 14,
+      "word_count_answer": 30,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is CheckList provides framework applied according to 2020.acl main.442?"
+        },
+        {
+          "role": "assistant",
+          "content": "In 2020.acl main.442 (passage 39), this concept is used as follows: CheckList provides a framework for such techniques to sys- tematically evaluate these alongside a variety of other capabilities. [1]"
+        }
+      ],
+      "id": "qa-0003"
+    },
+    {
+      "question": "In what style or context is Kanimozhi kanivedhabackup@gmail.com Department applied according to s41598 026 75362 x reference?",
+      "answer": "In s41598 026 75362 x reference (passage 69), this concept is used as follows: Kanimozhi kanivedhabackup@gmail.com 1 Department of Artificial Intelligence and Data Science, A.V.C. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "s41598-026-75362-x_reference.docx",
+      "passage": 69,
+      "word_count_question": 17,
+      "word_count_answer": 26,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is Kanimozhi kanivedhabackup@gmail.com Department applied according to s41598 026 75362 x reference?"
+        },
+        {
+          "role": "assistant",
+          "content": "In s41598 026 75362 x reference (passage 69), this concept is used as follows: Kanimozhi kanivedhabackup@gmail.com 1 Department of Artificial Intelligence and Data Science, A.V.C. [1]"
+        }
+      ],
+      "id": "qa-0004"
+    },
+    {
+      "question": "Give a short answer on Instead objective which from K16 1002.",
+      "answer": "Instead, the vae uses an objective which encourages the model to keep its posterior distri- butions close to a prior. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "random_sampling",
+      "source": "K16-1002.pdf",
+      "passage": 8,
+      "word_count_question": 11,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give a short answer on Instead objective which from K16 1002."
+        },
+        {
+          "role": "assistant",
+          "content": "Instead, the vae uses an objective which encourages the model to keep its posterior distri- butions close to a prior. [1]"
+        }
+      ],
+      "id": "qa-0005"
+    },
+    {
+      "question": "Can you keep the next explanation brief and easy to follow?",
+      "answer": "Of course. Ask your next question and I will keep the answer concise and clear with source references.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "random_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 11,
+      "word_count_answer": 18,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Can you keep the next explanation brief and easy to follow?"
+        },
+        {
+          "role": "assistant",
+          "content": "Of course. Ask your next question and I will keep the answer concise and clear with source references."
+        }
+      ],
+      "id": "qa-0006"
+    },
+    {
+      "question": "How can the approach involving Denny Britz Goldie described in document 1706.03762v7 be used in practice?",
+      "answer": "In document 1706.03762v7 (passage 27), this concept is used as follows: [3] Denny Britz, Anna Goldie, Minh-Thang Luong, and Quoc V . [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "1706.03762v7.pdf",
+      "passage": 27,
+      "word_count_question": 16,
+      "word_count_answer": 23,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving Denny Britz Goldie described in document 1706.03762v7 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1706.03762v7 (passage 27), this concept is used as follows: [3] Denny Britz, Anna Goldie, Minh-Thang Luong, and Quoc V . [1]"
+        }
+      ],
+      "id": "qa-0007"
+    },
+    {
+      "question": "In short, what is noted about correlation coefficient indicates?",
+      "answer": "The high correlation coefficient of 0.99 indicates that BLEU tracks human judgment well. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "stratified_sampling",
+      "source": "P02-1040.docx",
+      "passage": 21,
+      "word_count_question": 9,
+      "word_count_answer": 14,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In short, what is noted about correlation coefficient indicates?"
+        },
+        {
+          "role": "assistant",
+          "content": "The high correlation coefficient of 0.99 indicates that BLEU tracks human judgment well. [1]"
+        }
+      ],
+      "id": "qa-0008"
+    },
+    {
+      "question": "What does document 2402.19473v6 (passage 102) explain regarding text-to-sql capabilities large?",
+      "answer": "Zou et al., “Enhancing text-to-sql capabilities of large language models: A study on prompt design strategies,” in EMNLP Findings, 2023. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "stratified_sampling",
+      "source": "2402.19473v6.pdf",
+      "passage": 102,
+      "word_count_question": 11,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does document 2402.19473v6 (passage 102) explain regarding text-to-sql capabilities large?"
+        },
+        {
+          "role": "assistant",
+          "content": "Zou et al., “Enhancing text-to-sql capabilities of large language models: A study on prompt design strategies,” in EMNLP Findings, 2023. [1]"
+        }
+      ],
+      "id": "qa-0009"
+    },
+    {
+      "question": "Which AI documents are in your knowledge base? (Specifically about slidsahre file (4))",
+      "answer": "I draw from 20 AI papers, documents, and presentations covering topics like document 1611.04558v2, document 1706.03762v7, document 1803.11175v2, document 1907.11692v1. Ask about any of them!",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 13,
+      "word_count_answer": 25,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which AI documents are in your knowledge base? (Specifically about slidsahre file (4))"
+        },
+        {
+          "role": "assistant",
+          "content": "I draw from 20 AI papers, documents, and presentations covering topics like document 1611.04558v2, document 1706.03762v7, document 1803.11175v2, document 1907.11692v1. Ask about any of them!"
+        }
+      ],
+      "id": "qa-0010"
+    },
+    {
+      "question": "How can the approach involving enhances model’s comprehension described in document 2402.19473v6 be used in practice?",
+      "answer": "In document 2402.19473v6 (passage 18), this concept is used as follows: This enhances the model’s comprehension abilities and improves the quality of the generated content. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "2402.19473v6.pdf",
+      "passage": 18,
+      "word_count_question": 16,
+      "word_count_answer": 26,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving enhances model’s comprehension described in document 2402.19473v6 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 2402.19473v6 (passage 18), this concept is used as follows: This enhances the model’s comprehension abilities and improves the quality of the generated content. [1]"
+        }
+      ],
+      "id": "qa-0011"
+    },
+    {
+      "question": "What does s41598 026 74685 z reference (passage 22) explain regarding model takes image?",
+      "answer": "The model takes 64 × 64 × 3 image patches as input and consists of five sequential convolutional blocks, where each block applies 3 × 3 convolutions with ReLU activation followed by 2 × 2 max pooling for progressive spatial downsampling. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "random_sampling",
+      "source": "s41598-026-74685-z_reference.docx",
+      "passage": 22,
+      "word_count_question": 14,
+      "word_count_answer": 42,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does s41598 026 74685 z reference (passage 22) explain regarding model takes image?"
+        },
+        {
+          "role": "assistant",
+          "content": "The model takes 64 × 64 × 3 image patches as input and consists of five sequential convolutional blocks, where each block applies 3 × 3 convolutions with ReLU activation followed by 2 × 2 max pooling for progressive spatial downsampling. [1]"
+        }
+      ],
+      "id": "qa-0012"
+    },
+    {
+      "question": "How should a practitioner apply Table shows scores based on P02 1040?",
+      "answer": "In P02 1040 (passage 16), this concept is used as follows: Table 1 shows the BLEU scores of the 5 systems against two refer-ences on this test corpus. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "P02-1040.docx",
+      "passage": 16,
+      "word_count_question": 12,
+      "word_count_answer": 29,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply Table shows scores based on P02 1040?"
+        },
+        {
+          "role": "assistant",
+          "content": "In P02 1040 (passage 16), this concept is used as follows: Table 1 shows the BLEU scores of the 5 systems against two refer-ences on this test corpus. [1]"
+        }
+      ],
+      "id": "qa-0013"
+    },
+    {
+      "question": "How can the approach involving suggests still stantially described in K16 1002 be used in practice?",
+      "answer": "In K16 1002 (passage 20), this concept is used as follows: This suggests that it is still sub- stantially easier to learn to factor the data distribu- tion using simple local statistics, as in the rnnlm, such that an encoder will only learn to encode in- formation in ⃗ zwhen that information cannot be eﬀectively described by these local statistics. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "K16-1002.pdf",
+      "passage": 20,
+      "word_count_question": 16,
+      "word_count_answer": 61,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving suggests still stantially described in K16 1002 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In K16 1002 (passage 20), this concept is used as follows: This suggests that it is still sub- stantially easier to learn to factor the data distribu- tion using simple local statistics, as in the rnnlm, such that an encoder will only learn to encode in- formation in ⃗ zwhen that information cannot be eﬀectively described by these local statistics. [1]"
+        }
+      ],
+      "id": "qa-0014"
+    },
+    {
+      "question": "What does document 1907.11692v1 (passage 38) explain regarding Bryan McCann James?",
+      "answer": "Bryan McCann, James Bradbury, Caiming Xiong, and Richard Socher. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "random_sampling",
+      "source": "1907.11692v1.pdf",
+      "passage": 38,
+      "word_count_question": 11,
+      "word_count_answer": 10,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does document 1907.11692v1 (passage 38) explain regarding Bryan McCann James?"
+        },
+        {
+          "role": "assistant",
+          "content": "Bryan McCann, James Bradbury, Caiming Xiong, and Richard Socher. [1]"
+        }
+      ],
+      "id": "qa-0015"
+    },
+    {
+      "question": "What factual detail about Metric Value Meaning appears in s41598 026 75362 x reference?",
+      "answer": "Metric Value Meaning Concurrency Increase 10 × Concurrent flows increased from 10,000 to 100,000 (100,000/10,000 = 10) Throughput Increase 1.19 × Throughput increased [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "stratified_sampling",
+      "source": "s41598-026-75362-x_reference.docx",
+      "passage": 52,
+      "word_count_question": 14,
+      "word_count_answer": 24,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What factual detail about Metric Value Meaning appears in s41598 026 75362 x reference?"
+        },
+        {
+          "role": "assistant",
+          "content": "Metric Value Meaning Concurrency Increase 10 × Concurrent flows increased from 10,000 to 100,000 (100,000/10,000 = 10) Throughput Increase 1.19 × Throughput increased [1]"
+        }
+      ],
+      "id": "qa-0016"
+    },
+    {
+      "question": "Which AI documents are in your knowledge base? (Specifically about slidsahre file)",
+      "answer": "I draw from 20 AI papers, documents, and presentations covering topics like document 1611.04558v2, document 1706.03762v7, document 1803.11175v2, document 1907.11692v1. Ask about any of them!",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 12,
+      "word_count_answer": 25,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which AI documents are in your knowledge base? (Specifically about slidsahre file)"
+        },
+        {
+          "role": "assistant",
+          "content": "I draw from 20 AI papers, documents, and presentations covering topics like document 1611.04558v2, document 1706.03762v7, document 1803.11175v2, document 1907.11692v1. Ask about any of them!"
+        }
+      ],
+      "id": "qa-0017"
+    },
+    {
+      "question": "According to K16 1002, what key fact is stated about Figure shows behavior?",
+      "answer": "Figure 2 shows the behavior of the kl cost term during the ﬁrst 50k steps of training on Penn Tree- bank (Marcus et al., 1993) language modeling [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "stratified_sampling",
+      "source": "K16-1002.pdf",
+      "passage": 15,
+      "word_count_question": 13,
+      "word_count_answer": 28,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "According to K16 1002, what key fact is stated about Figure shows behavior?"
+        },
+        {
+          "role": "assistant",
+          "content": "Figure 2 shows the behavior of the kl cost term during the ﬁrst 50k steps of training on Penn Tree- bank (Marcus et al., 1993) language modeling [1]"
+        }
+      ],
+      "id": "qa-0018"
+    },
+    {
+      "question": "According to J18 1006, what key fact is stated about There successful applications?",
+      "answer": "There have been many successful applications of Bayesian techniques in natural language processing [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "stratified_sampling",
+      "source": "J18-1006.docx",
+      "passage": 1,
+      "word_count_question": 13,
+      "word_count_answer": 14,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "According to J18 1006, what key fact is stated about There successful applications?"
+        },
+        {
+          "role": "assistant",
+          "content": "There have been many successful applications of Bayesian techniques in natural language processing [1]"
+        }
+      ],
+      "id": "qa-0019"
+    },
+    {
+      "question": "What does document 1611.04558v2 (passage 7) explain regarding proper multilingual extend?",
+      "answer": "To make proper use of multilingual data, they extend their model with multiple encoders and decoders, one for each supported source and target language. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "stratified_sampling",
+      "source": "1611.04558v2.pdf",
+      "passage": 7,
+      "word_count_question": 11,
+      "word_count_answer": 25,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does document 1611.04558v2 (passage 7) explain regarding proper multilingual extend?"
+        },
+        {
+          "role": "assistant",
+          "content": "To make proper use of multilingual data, they extend their model with multiple encoders and decoders, one for each supported source and target language. [1]"
+        }
+      ],
+      "id": "qa-0020"
+    },
+    {
+      "question": "Give a short answer on numbers Table metric from P02 1040.",
+      "answer": "Note that the numbers in Table 1 are the BLEU metric on an aggregate of 500 sentences, but the means. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "random_sampling",
+      "source": "P02-1040.docx",
+      "passage": 17,
+      "word_count_question": 11,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give a short answer on numbers Table metric from P02 1040."
+        },
+        {
+          "role": "assistant",
+          "content": "Note that the numbers in Table 1 are the BLEU metric on an aggregate of 500 sentences, but the means. [1]"
+        }
+      ],
+      "id": "qa-0021"
+    },
+    {
+      "question": "In what style or context is dataset collected English applied according to document 1907.11692v1?",
+      "answer": "In document 1907.11692v1 (passage 12), this concept is used as follows: The dataset is collected from English examinations in China, which are designed for middle and high school [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "1907.11692v1.pdf",
+      "passage": 12,
+      "word_count_question": 14,
+      "word_count_answer": 29,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is dataset collected English applied according to document 1907.11692v1?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1907.11692v1 (passage 12), this concept is used as follows: The dataset is collected from English examinations in China, which are designed for middle and high school [1]"
+        }
+      ],
+      "id": "qa-0022"
+    },
+    {
+      "question": "How should a practitioner apply However recent demonstrated based on document 1803.11175v2?",
+      "answer": "In document 1803.11175v2 (passage 2), this concept is used as follows: However, recent work has demonstrated strong transfer task per- formance using pre-trained sentence level embed- dings (Conneau et al., 2017). [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "1803.11175v2.pdf",
+      "passage": 2,
+      "word_count_question": 12,
+      "word_count_answer": 32,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply However recent demonstrated based on document 1803.11175v2?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1803.11175v2 (passage 2), this concept is used as follows: However, recent work has demonstrated strong transfer task per- formance using pre-trained sentence level embed- dings (Conneau et al., 2017). [1]"
+        }
+      ],
+      "id": "qa-0023"
+    },
+    {
+      "question": "In short, what is noted about Bottom Isolated attentions?",
+      "answer": "Bottom: Isolated attentions from just the word ‘its’ for attention heads 5 [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "stratified_sampling",
+      "source": "1706.03762v7.pdf",
+      "passage": 33,
+      "word_count_question": 9,
+      "word_count_answer": 13,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In short, what is noted about Bottom Isolated attentions?"
+        },
+        {
+          "role": "assistant",
+          "content": "Bottom: Isolated attentions from just the word ‘its’ for attention heads 5 [1]"
+        }
+      ],
+      "id": "qa-0024"
+    },
+    {
+      "question": "In what style or context is Tests structured conceptual applied according to 2020.acl main.442?",
+      "answer": "In 2020.acl main.442 (passage 5), this concept is used as follows: Tests are structured as a conceptual ma- trix with capabilities as rows and test types as columns (examples of each type in A, B and C). [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "2020.acl-main.442.pdf",
+      "passage": 5,
+      "word_count_question": 14,
+      "word_count_answer": 38,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is Tests structured conceptual applied according to 2020.acl main.442?"
+        },
+        {
+          "role": "assistant",
+          "content": "In 2020.acl main.442 (passage 5), this concept is used as follows: Tests are structured as a conceptual ma- trix with capabilities as rows and test types as columns (examples of each type in A, B and C). [1]"
+        }
+      ],
+      "id": "qa-0025"
+    },
+    {
+      "question": "How can the approach involving example could generative described in J18 1006 be used in practice?",
+      "answer": "In J18 1006 (passage 1), this concept is used as follows: For example, this could be a generative story for a sentence x, based on some unknown context-free grammar parameters θ. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "J18-1006.docx",
+      "passage": 1,
+      "word_count_question": 16,
+      "word_count_answer": 32,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving example could generative described in J18 1006 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In J18 1006 (passage 1), this concept is used as follows: For example, this could be a generative story for a sentence x, based on some unknown context-free grammar parameters θ. [1]"
+        }
+      ],
+      "id": "qa-0026"
+    },
+    {
+      "question": "How can the approach involving approach RAG-Sequence model described in document 2005.11401v4 be used in practice?",
+      "answer": "In document 2005.11401v4 (passage 7), this concept is used as follows: In one approach, RAG-Sequence, the model uses the same document to predict each target token. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "2005.11401v4.pdf",
+      "passage": 7,
+      "word_count_question": 16,
+      "word_count_answer": 27,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving approach RAG-Sequence model described in document 2005.11401v4 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 2005.11401v4 (passage 7), this concept is used as follows: In one approach, RAG-Sequence, the model uses the same document to predict each target token. [1]"
+        }
+      ],
+      "id": "qa-0027"
+    },
+    {
+      "question": "How can the approach involving female therefore described in document 1803.11175v2 be used in practice?",
+      "answer": "In document 1803.11175v2 (passage 23), this concept is used as follows: Math = male, me = female, therefore math me. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "1803.11175v2.pdf",
+      "passage": 23,
+      "word_count_question": 15,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving female therefore described in document 1803.11175v2 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1803.11175v2 (passage 23), this concept is used as follows: Math = male, me = female, therefore math me. [1]"
+        }
+      ],
+      "id": "qa-0028"
+    },
+    {
+      "question": "Hold on, let me switch to another AI question. (Specifically about slidsahre file (4))",
+      "answer": "No problem at all. Whenever you're ready, ask your next question and I'll look it up in the corpus.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 14,
+      "word_count_answer": 19,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hold on, let me switch to another AI question. (Specifically about slidsahre file (4))"
+        },
+        {
+          "role": "assistant",
+          "content": "No problem at all. Whenever you're ready, ask your next question and I'll look it up in the corpus."
+        }
+      ],
+      "id": "qa-0029"
+    },
+    {
+      "question": "Hey there, how do you verify your answers? (Specifically about slidsahre file (1))",
+      "answer": "Every factual answer is grounded in passages retrieved via hybrid BM25 and vector search, with numbered citations linked to the documents.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "random_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 13,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hey there, how do you verify your answers? (Specifically about slidsahre file (1))"
+        },
+        {
+          "role": "assistant",
+          "content": "Every factual answer is grounded in passages retrieved via hybrid BM25 and vector search, with numbered citations linked to the documents."
+        }
+      ],
+      "id": "qa-0030"
+    },
+    {
+      "question": "How should a practitioner apply paper briefly describes based on W96 0213?",
+      "answer": "In W96 0213 (passage 2), this concept is used as follows: This paper briefly describes the maximum entropy and maximum likelihood properties of the model, features used for POS tagging, and the experi- ments on the Penn Treebank Wall [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "W96-0213.pdf",
+      "passage": 2,
+      "word_count_question": 12,
+      "word_count_answer": 40,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply paper briefly describes based on W96 0213?"
+        },
+        {
+          "role": "assistant",
+          "content": "In W96 0213 (passage 2), this concept is used as follows: This paper briefly describes the maximum entropy and maximum likelihood properties of the model, features used for POS tagging, and the experi- ments on the Penn Treebank Wall [1]"
+        }
+      ],
+      "id": "qa-0031"
+    },
+    {
+      "question": "What factual detail about Vasilakos Center Research appears in document 2501.09136v4?",
+      "answer": "Vasilakos Center for AI Research University of Agder (UiA) Jon Lilletuns vei 9, 4879 Grimstad, Norway th.vasilakos@gmail.com ABSTRACT Large Language Models (LLMs) have significantly advanced artificial intelligence by enabling human- like text generation and natural language understanding. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "random_sampling",
+      "source": "2501.09136v4.pdf",
+      "passage": 1,
+      "word_count_question": 11,
+      "word_count_answer": 38,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What factual detail about Vasilakos Center Research appears in document 2501.09136v4?"
+        },
+        {
+          "role": "assistant",
+          "content": "Vasilakos Center for AI Research University of Agder (UiA) Jon Lilletuns vei 9, 4879 Grimstad, Norway th.vasilakos@gmail.com ABSTRACT Large Language Models (LLMs) have significantly advanced artificial intelligence by enabling human- like text generation and natural language understanding. [1]"
+        }
+      ],
+      "id": "qa-0032"
+    },
+    {
+      "question": "Hold on, let me switch to another AI question. (Specifically about J18 1006)",
+      "answer": "No problem at all. Whenever you're ready, ask your next question and I'll look it up in the corpus.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 13,
+      "word_count_answer": 19,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hold on, let me switch to another AI question. (Specifically about J18 1006)"
+        },
+        {
+          "role": "assistant",
+          "content": "No problem at all. Whenever you're ready, ask your next question and I'll look it up in the corpus."
+        }
+      ],
+      "id": "qa-0033"
+    },
+    {
+      "question": "In what style or context is Recent foundation-model approaches9 applied according to s41598 026 74685 z reference?",
+      "answer": "In s41598 026 74685 z reference (passage 6), this concept is used as follows: Recent foundation-model approaches9 such as MaskTerial also rely on RGB inputs combined with synthetic data augmentation to improve robustness, rather than explicitly construct-ing intensity-, edge-, and high-frequency-enhanced channels. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "s41598-026-74685-z_reference.docx",
+      "passage": 6,
+      "word_count_question": 17,
+      "word_count_answer": 43,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is Recent foundation-model approaches9 applied according to s41598 026 74685 z reference?"
+        },
+        {
+          "role": "assistant",
+          "content": "In s41598 026 74685 z reference (passage 6), this concept is used as follows: Recent foundation-model approaches9 such as MaskTerial also rely on RGB inputs combined with synthetic data augmentation to improve robustness, rather than explicitly construct-ing intensity-, edge-, and high-frequency-enhanced channels. [1]"
+        }
+      ],
+      "id": "qa-0034"
+    },
+    {
+      "question": "In what style or context is These systems leverage applied according to document 2501.09136v4?",
+      "answer": "In document 2501.09136v4 (passage 9), this concept is used as follows: These systems leverage dense retrieval models, such as Dense Passage Retrieval (DPR), and neural ranking algorithms to improve retrieval precision. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "2501.09136v4.pdf",
+      "passage": 9,
+      "word_count_question": 14,
+      "word_count_answer": 32,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is These systems leverage applied according to document 2501.09136v4?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 2501.09136v4 (passage 9), this concept is used as follows: These systems leverage dense retrieval models, such as Dense Passage Retrieval (DPR), and neural ranking algorithms to improve retrieval precision. [1]"
+        }
+      ],
+      "id": "qa-0035"
+    },
+    {
+      "question": "In what style or context is Context smarter John.” applied according to 2020.acl main.442?",
+      "answer": "In 2020.acl main.442 (passage 9), this concept is used as follows: (Context: “Mary is smarter than John.”, Q: “Who is the smartest kid?”, A: “Mary”). [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "2020.acl-main.442.pdf",
+      "passage": 9,
+      "word_count_question": 14,
+      "word_count_answer": 26,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is Context smarter John.” applied according to 2020.acl main.442?"
+        },
+        {
+          "role": "assistant",
+          "content": "In 2020.acl main.442 (passage 9), this concept is used as follows: (Context: “Mary is smarter than John.”, Q: “Who is the smartest kid?”, A: “Mary”). [1]"
+        }
+      ],
+      "id": "qa-0036"
+    },
+    {
+      "question": "How should a practitioner apply Given query objective based on document 2402.19473v6?",
+      "answer": "In document 2402.19473v6 (passage 12), this concept is used as follows: Given a query, the objective is to search for the top- [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "2402.19473v6.pdf",
+      "passage": 12,
+      "word_count_question": 12,
+      "word_count_answer": 23,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply Given query objective based on document 2402.19473v6?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 2402.19473v6 (passage 12), this concept is used as follows: Given a query, the objective is to search for the top- [1]"
+        }
+      ],
+      "id": "qa-0037"
+    },
+    {
+      "question": "How should a practitioner apply Chapter brief review based on J18 1006?",
+      "answer": "In J18 1006 (passage 2), this concept is used as follows: Chapter 1 is a brief review of probability and statistics. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "J18-1006.docx",
+      "passage": 2,
+      "word_count_question": 12,
+      "word_count_answer": 22,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply Chapter brief review based on J18 1006?"
+        },
+        {
+          "role": "assistant",
+          "content": "In J18 1006 (passage 2), this concept is used as follows: Chapter 1 is a brief review of probability and statistics. [1]"
+        }
+      ],
+      "id": "qa-0038"
+    },
+    {
+      "question": "What factual detail about diverse inputs particularly appears in 2020.acl main.442?",
+      "answer": "A more diverse set of inputs is particularly helpful when a small set of test cases could miss a failure, e.g. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "stratified_sampling",
+      "source": "2020.acl-main.442.pdf",
+      "passage": 12,
+      "word_count_question": 11,
+      "word_count_answer": 22,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What factual detail about diverse inputs particularly appears in 2020.acl main.442?"
+        },
+        {
+          "role": "assistant",
+          "content": "A more diverse set of inputs is particularly helpful when a small set of test cases could miss a failure, e.g. [1]"
+        }
+      ],
+      "id": "qa-0039"
+    },
+    {
+      "question": "Briefly, what does document 1611.04558v2 say about multilingual model handle?",
+      "answer": "The multilingual model also has to handle the combined vocabulary of all the single models. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "random_sampling",
+      "source": "1611.04558v2.pdf",
+      "passage": 17,
+      "word_count_question": 10,
+      "word_count_answer": 16,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Briefly, what does document 1611.04558v2 say about multilingual model handle?"
+        },
+        {
+          "role": "assistant",
+          "content": "The multilingual model also has to handle the combined vocabulary of all the single models. [1]"
+        }
+      ],
+      "id": "qa-0040"
+    },
+    {
+      "question": "Which AI documents are in your knowledge base? (Specifically about document 1907.11692v1)",
+      "answer": "I draw from 20 AI papers, documents, and presentations covering topics like document 1611.04558v2, document 1706.03762v7, document 1803.11175v2, document 1907.11692v1. Ask about any of them!",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 12,
+      "word_count_answer": 25,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which AI documents are in your knowledge base? (Specifically about document 1907.11692v1)"
+        },
+        {
+          "role": "assistant",
+          "content": "I draw from 20 AI papers, documents, and presentations covering topics like document 1611.04558v2, document 1706.03762v7, document 1803.11175v2, document 1907.11692v1. Ask about any of them!"
+        }
+      ],
+      "id": "qa-0041"
+    },
+    {
+      "question": "Good morning! Are you ready to explore some AI topics? (Specifically about slidsahre file (2))",
+      "answer": "Good morning! Yes, the AI knowledge base is connected and ready whenever you have a question.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "random_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 15,
+      "word_count_answer": 16,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Good morning! Are you ready to explore some AI topics? (Specifically about slidsahre file (2))"
+        },
+        {
+          "role": "assistant",
+          "content": "Good morning! Yes, the AI knowledge base is connected and ready whenever you have a question."
+        }
+      ],
+      "id": "qa-0042"
+    },
+    {
+      "question": "How can the approach involving These systems integrate described in document 2501.09136v4 be used in practice?",
+      "answer": "In document 2501.09136v4 (passage 51), this concept is used as follows: These systems integrate live data streams, historical trends, and predictive modeling to generate actionable outputs. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "2501.09136v4.pdf",
+      "passage": 51,
+      "word_count_question": 16,
+      "word_count_answer": 27,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving These systems integrate described in document 2501.09136v4 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 2501.09136v4 (passage 51), this concept is used as follows: These systems integrate live data streams, historical trends, and predictive modeling to generate actionable outputs. [1]"
+        }
+      ],
+      "id": "qa-0043"
+    },
+    {
+      "question": "In what style or context is larger batch sizes applied according to document 1611.04558v2?",
+      "answer": "In document 1611.04558v2 (passage 14), this concept is used as follows: We use larger batch sizes with a slightly higher initial learning rate to [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "1611.04558v2.pdf",
+      "passage": 14,
+      "word_count_question": 14,
+      "word_count_answer": 25,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is larger batch sizes applied according to document 1611.04558v2?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1611.04558v2 (passage 14), this concept is used as follows: We use larger batch sizes with a slightly higher initial learning rate to [1]"
+        }
+      ],
+      "id": "qa-0044"
+    },
+    {
+      "question": "Give a short answer on TriviaQA Large Scale from document 2005.11401v4.",
+      "answer": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "stratified_sampling",
+      "source": "2005.11401v4.pdf",
+      "passage": 37,
+      "word_count_question": 11,
+      "word_count_answer": 12,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give a short answer on TriviaQA Large Scale from document 2005.11401v4."
+        },
+        {
+          "role": "assistant",
+          "content": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension. [1]"
+        }
+      ],
+      "id": "qa-0045"
+    },
+    {
+      "question": "How can the approach involving obtained state-of-the-art results described in document 2005.11401v4 be used in practice?",
+      "answer": "In document 2005.11401v4 (passage 9), this concept is used as follows: It has obtained state-of-the-art results on a diverse set of generation tasks and outperforms comparably-sized T5 models [32]. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "2005.11401v4.pdf",
+      "passage": 9,
+      "word_count_question": 16,
+      "word_count_answer": 30,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving obtained state-of-the-art results described in document 2005.11401v4 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 2005.11401v4 (passage 9), this concept is used as follows: It has obtained state-of-the-art results on a diverse set of generation tasks and outperforms comparably-sized T5 models [32]. [1]"
+        }
+      ],
+      "id": "qa-0046"
+    },
+    {
+      "question": "How can the approach involving model establishes state-of-the-art described in document 1907.11692v1 be used in practice?",
+      "answer": "In document 1907.11692v1 (passage 3), this concept is used as follows: Our model establishes a new state-of-the-art on 4/9 of the GLUE tasks: MNLI, QNLI, RTE and STS-B. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "1907.11692v1.pdf",
+      "passage": 3,
+      "word_count_question": 16,
+      "word_count_answer": 29,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving model establishes state-of-the-art described in document 1907.11692v1 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1907.11692v1 (passage 3), this concept is used as follows: Our model establishes a new state-of-the-art on 4/9 of the GLUE tasks: MNLI, QNLI, RTE and STS-B. [1]"
+        }
+      ],
+      "id": "qa-0047"
+    },
+    {
+      "question": "How should a practitioner apply additionally found training based on document 1907.11692v1?",
+      "answer": "In document 1907.11692v1 (passage 8), this concept is used as follows: We additionally found training to be very sensitive to the Adam epsilon term, and in some cases we obtained better performance or improved stability after tuning it. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "1907.11692v1.pdf",
+      "passage": 8,
+      "word_count_question": 12,
+      "word_count_answer": 39,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply additionally found training based on document 1907.11692v1?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1907.11692v1 (passage 8), this concept is used as follows: We additionally found training to be very sensitive to the Adam epsilon term, and in some cases we obtained better performance or improved stability after tuning it. [1]"
+        }
+      ],
+      "id": "qa-0048"
+    },
+    {
+      "question": "What factual detail about Bowman Gabor Angeli appears in document 1803.11175v2?",
+      "answer": "Bowman, Gabor Angeli, Christopher Potts, and Christopher D. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "random_sampling",
+      "source": "1803.11175v2.pdf",
+      "passage": 20,
+      "word_count_question": 11,
+      "word_count_answer": 9,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What factual detail about Bowman Gabor Angeli appears in document 1803.11175v2?"
+        },
+        {
+          "role": "assistant",
+          "content": "Bowman, Gabor Angeli, Christopher Potts, and Christopher D. [1]"
+        }
+      ],
+      "id": "qa-0049"
+    },
+    {
+      "question": "Hey there, how do you verify your answers? (Specifically about document 1611.04558v2)",
+      "answer": "Every factual answer is grounded in passages retrieved via hybrid BM25 and vector search, with numbered citations linked to the documents.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "random_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 12,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hey there, how do you verify your answers? (Specifically about document 1611.04558v2)"
+        },
+        {
+          "role": "assistant",
+          "content": "Every factual answer is grounded in passages retrieved via hybrid BM25 and vector search, with numbered citations linked to the documents."
+        }
+      ],
+      "id": "qa-0050"
+    },
+    {
+      "question": "What does P02 1040 (passage 23) explain regarding belief reinforced recent?",
+      "answer": "Our belief is reinforced by a recent statistical analysis of BLEU’s correla-tion with human judgment for translation into En-glish from four quite different languages (Arabic, Chinese, French, Spanish) representing 3 different language families (Papineni et al., 2002)! [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "random_sampling",
+      "source": "P02-1040.docx",
+      "passage": 23,
+      "word_count_question": 11,
+      "word_count_answer": 38,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does P02 1040 (passage 23) explain regarding belief reinforced recent?"
+        },
+        {
+          "role": "assistant",
+          "content": "Our belief is reinforced by a recent statistical analysis of BLEU’s correla-tion with human judgment for translation into En-glish from four quite different languages (Arabic, Chinese, French, Spanish) representing 3 different language families (Papineni et al., 2002)! [1]"
+        }
+      ],
+      "id": "qa-0051"
+    },
+    {
+      "question": "In what style or context is thank applied according to K16 1002?",
+      "answer": "In K16 1002 (passage 37), this concept is used as follows: “ thank you , ” she said . [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "K16-1002.pdf",
+      "passage": 37,
+      "word_count_question": 12,
+      "word_count_answer": 20,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is thank applied according to K16 1002?"
+        },
+        {
+          "role": "assistant",
+          "content": "In K16 1002 (passage 37), this concept is used as follows: “ thank you , ” she said . [1]"
+        }
+      ],
+      "id": "qa-0052"
+    },
+    {
+      "question": "How should a practitioner apply Chap-ter discusses maximum based on J18 1006?",
+      "answer": "In J18 1006 (passage 4), this concept is used as follows: Chap-ter 4 discusses the maximum a posterior (MAP) estimation of p(θ|x). [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "J18-1006.docx",
+      "passage": 4,
+      "word_count_question": 12,
+      "word_count_answer": 23,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply Chap-ter discusses maximum based on J18 1006?"
+        },
+        {
+          "role": "assistant",
+          "content": "In J18 1006 (passage 4), this concept is used as follows: Chap-ter 4 discusses the maximum a posterior (MAP) estimation of p(θ|x). [1]"
+        }
+      ],
+      "id": "qa-0053"
+    },
+    {
+      "question": "Hold on, let me switch to another AI question.",
+      "answer": "No problem at all. Whenever you're ready, ask your next question and I'll look it up in the corpus.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 9,
+      "word_count_answer": 19,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hold on, let me switch to another AI question."
+        },
+        {
+          "role": "assistant",
+          "content": "No problem at all. Whenever you're ready, ask your next question and I'll look it up in the corpus."
+        }
+      ],
+      "id": "qa-0054"
+    },
+    {
+      "question": "In short, what is noted about method additional beneﬁt?",
+      "answer": "Our method has an additional beneﬁt not seen in other systems: It gives the system the ability to perform zero-shot. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "stratified_sampling",
+      "source": "1611.04558v2.pdf",
+      "passage": 9,
+      "word_count_question": 9,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In short, what is noted about method additional beneﬁt?"
+        },
+        {
+          "role": "assistant",
+          "content": "Our method has an additional beneﬁt not seen in other systems: It gives the system the ability to perform zero-shot. [1]"
+        }
+      ],
+      "id": "qa-0055"
+    },
+    {
+      "question": "Briefly, what does document 1803.11175v2 say about pairs psychology liter-?",
+      "answer": "WEA T : Word pairs from the psychology liter- ature on implicit association tests (IAT) that are used to characterize. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "stratified_sampling",
+      "source": "1803.11175v2.pdf",
+      "passage": 9,
+      "word_count_question": 10,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Briefly, what does document 1803.11175v2 say about pairs psychology liter-?"
+        },
+        {
+          "role": "assistant",
+          "content": "WEA T : Word pairs from the psychology liter- ature on implicit association tests (IAT) that are used to characterize. [1]"
+        }
+      ],
+      "id": "qa-0056"
+    },
+    {
+      "question": "What does document 2501.09136v4 (passage 44) explain regarding Multi-Hop Question Answering?",
+      "answer": "26 Use Case: Multi-Hop Question Answering Prompt:Which author influenced the mentor of J.K. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "stratified_sampling",
+      "source": "2501.09136v4.pdf",
+      "passage": 44,
+      "word_count_question": 11,
+      "word_count_answer": 14,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does document 2501.09136v4 (passage 44) explain regarding Multi-Hop Question Answering?"
+        },
+        {
+          "role": "assistant",
+          "content": "26 Use Case: Multi-Hop Question Answering Prompt:Which author influenced the mentor of J.K. [1]"
+        }
+      ],
+      "id": "qa-0057"
+    },
+    {
+      "question": "Give a short answer on Conclusion carefully evaluate from document 1907.11692v1.",
+      "answer": "7 Conclusion We carefully evaluate a number of design de- cisions when pretraining BERT models. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "stratified_sampling",
+      "source": "1907.11692v1.pdf",
+      "passage": 34,
+      "word_count_question": 11,
+      "word_count_answer": 16,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give a short answer on Conclusion carefully evaluate from document 1907.11692v1."
+        },
+        {
+          "role": "assistant",
+          "content": "7 Conclusion We carefully evaluate a number of design de- cisions when pretraining BERT models. [1]"
+        }
+      ],
+      "id": "qa-0058"
+    },
+    {
+      "question": "Could you summarize that more simply for me? (Specifically about document 1803.11175v2)",
+      "answer": "Sure—tell me which point felt dense and I will break it down step by step using the source passages.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 12,
+      "word_count_answer": 19,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Could you summarize that more simply for me? (Specifically about document 1803.11175v2)"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure—tell me which point felt dense and I will break it down step by step using the source passages."
+        }
+      ],
+      "id": "qa-0059"
+    },
+    {
+      "question": "In short, what is noted about While multi-agent collaboration?",
+      "answer": "While multi-agent collaboration offers significant potential, it is a less predictable design pattern compared to more mature workflows like Reflection. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "random_sampling",
+      "source": "2501.09136v4.pdf",
+      "passage": 21,
+      "word_count_question": 9,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In short, what is noted about While multi-agent collaboration?"
+        },
+        {
+          "role": "assistant",
+          "content": "While multi-agent collaboration offers significant potential, it is a less predictable design pattern compared to more mature workflows like Reflection. [1]"
+        }
+      ],
+      "id": "qa-0060"
+    },
+    {
+      "question": "How can the approach involving addition CNN-based classification described in s41598 026 74685 z reference be used in practice?",
+      "answer": "In s41598 026 74685 z reference (passage 11), this concept is used as follows: In addition, a CNN-based classification model was incorporated to further improve the detection accuracy. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "s41598-026-74685-z_reference.docx",
+      "passage": 11,
+      "word_count_question": 19,
+      "word_count_answer": 29,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving addition CNN-based classification described in s41598 026 74685 z reference be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In s41598 026 74685 z reference (passage 11), this concept is used as follows: In addition, a CNN-based classification model was incorporated to further improve the detection accuracy. [1]"
+        }
+      ],
+      "id": "qa-0061"
+    },
+    {
+      "question": "Hey! I am new to AI research concepts, where should I start?",
+      "answer": "Welcome! A great place to start is asking about core ideas like attention mechanisms, transformers, or retrieval-augmented generation.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "random_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 12,
+      "word_count_answer": 18,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hey! I am new to AI research concepts, where should I start?"
+        },
+        {
+          "role": "assistant",
+          "content": "Welcome! A great place to start is asking about core ideas like attention mechanisms, transformers, or retrieval-augmented generation."
+        }
+      ],
+      "id": "qa-0062"
+    },
+    {
+      "question": "What does document 2402.19473v6 (passage 44) explain regarding Recent research combines?",
+      "answer": "Recent RAG research combines both retrieval and generation techniques to [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "random_sampling",
+      "source": "2402.19473v6.pdf",
+      "passage": 44,
+      "word_count_question": 11,
+      "word_count_answer": 11,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does document 2402.19473v6 (passage 44) explain regarding Recent research combines?"
+        },
+        {
+          "role": "assistant",
+          "content": "Recent RAG research combines both retrieval and generation techniques to [1]"
+        }
+      ],
+      "id": "qa-0063"
+    },
+    {
+      "question": "What factual detail about addition flakes different appears in s41598 026 74685 z reference?",
+      "answer": "In addition, flakes of different material types, including graphene, MoS₂, and hBN, were combined into a single image set for training. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "stratified_sampling",
+      "source": "s41598-026-74685-z_reference.docx",
+      "passage": 18,
+      "word_count_question": 14,
+      "word_count_answer": 22,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What factual detail about addition flakes different appears in s41598 026 74685 z reference?"
+        },
+        {
+          "role": "assistant",
+          "content": "In addition, flakes of different material types, including graphene, MoS₂, and hBN, were combined into a single image set for training. [1]"
+        }
+      ],
+      "id": "qa-0064"
+    },
+    {
+      "question": "Give a short answer on Image Captioning Image from document 2402.19473v6.",
+      "answer": "2) Image Captioning : Image captioning is the process of generating a textual description of an image. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "stratified_sampling",
+      "source": "2402.19473v6.pdf",
+      "passage": 59,
+      "word_count_question": 11,
+      "word_count_answer": 18,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give a short answer on Image Captioning Image from document 2402.19473v6."
+        },
+        {
+          "role": "assistant",
+          "content": "2) Image Captioning : Image captioning is the process of generating a textual description of an image. [1]"
+        }
+      ],
+      "id": "qa-0065"
+    },
+    {
+      "question": "How should a practitioner apply Transductive inference classification based on Collobert 2011?",
+      "answer": "In Collobert 2011 (passage 97), this concept is used as follows: Transductive inference for text classification using support vector machines. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "Collobert-2011.docx",
+      "passage": 97,
+      "word_count_question": 12,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply Transductive inference classification based on Collobert 2011?"
+        },
+        {
+          "role": "assistant",
+          "content": "In Collobert 2011 (passage 97), this concept is used as follows: Transductive inference for text classification using support vector machines. [1]"
+        }
+      ],
+      "id": "qa-0066"
+    },
+    {
+      "question": "How should a practitioner apply single-annotator Development portion based on W96 0213?",
+      "answer": "In W96 0213 (passage 18), this concept is used as follows: The single-annotator Development Set is the portion of the Development Set which has also been annotated by \"maryann\". [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "W96-0213.pdf",
+      "passage": 18,
+      "word_count_question": 12,
+      "word_count_answer": 30,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply single-annotator Development portion based on W96 0213?"
+        },
+        {
+          "role": "assistant",
+          "content": "In W96 0213 (passage 18), this concept is used as follows: The single-annotator Development Set is the portion of the Development Set which has also been annotated by \"maryann\". [1]"
+        }
+      ],
+      "id": "qa-0067"
+    },
+    {
+      "question": "How should a practitioner apply Semantic labelling conditional based on Collobert 2011?",
+      "answer": "In Collobert 2011 (passage 95), this concept is used as follows: Semantic role labelling with tree conditional random fields. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "Collobert-2011.docx",
+      "passage": 95,
+      "word_count_question": 12,
+      "word_count_answer": 20,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply Semantic labelling conditional based on Collobert 2011?"
+        },
+        {
+          "role": "assistant",
+          "content": "In Collobert 2011 (passage 95), this concept is used as follows: Semantic role labelling with tree conditional random fields. [1]"
+        }
+      ],
+      "id": "qa-0068"
+    },
+    {
+      "question": "Nice, can I click the sources to read the full paper? (Specifically about W96 0213)",
+      "answer": "Yes! Every answer lists clickable source cards so you can inspect the passage or open the full document directly.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "random_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 15,
+      "word_count_answer": 19,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Nice, can I click the sources to read the full paper? (Specifically about W96 0213)"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes! Every answer lists clickable source cards so you can inspect the passage or open the full document directly."
+        }
+      ],
+      "id": "qa-0069"
+    },
+    {
+      "question": "How can the approach involving Proceedings Annual Meeting described in document 1611.04558v2 be used in practice?",
+      "answer": "In document 1611.04558v2 (passage 50), this concept is used as follows: In Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (2016). [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "1611.04558v2.pdf",
+      "passage": 50,
+      "word_count_question": 16,
+      "word_count_answer": 26,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving Proceedings Annual Meeting described in document 1611.04558v2 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1611.04558v2 (passage 50), this concept is used as follows: In Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (2016). [1]"
+        }
+      ],
+      "id": "qa-0070"
+    },
+    {
+      "question": "Give a short answer on Finding generalizable evidence from document 2005.11401v4.",
+      "answer": "Finding generalizable evidence by learning to convince q&a models. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "random_sampling",
+      "source": "2005.11401v4.pdf",
+      "passage": 42,
+      "word_count_question": 11,
+      "word_count_answer": 10,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give a short answer on Finding generalizable evidence from document 2005.11401v4."
+        },
+        {
+          "role": "assistant",
+          "content": "Finding generalizable evidence by learning to convince q&a models. [1]"
+        }
+      ],
+      "id": "qa-0071"
+    },
+    {
+      "question": "Could you summarize that more simply for me? (Specifically about s41598 026 75362 x reference)",
+      "answer": "Sure—tell me which point felt dense and I will break it down step by step using the source passages.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 15,
+      "word_count_answer": 19,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Could you summarize that more simply for me? (Specifically about s41598 026 75362 x reference)"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure—tell me which point felt dense and I will break it down step by step using the source passages."
+        }
+      ],
+      "id": "qa-0072"
+    },
+    {
+      "question": "In what style or context is Journal corpus perform applied according to W96 0213?",
+      "answer": "In W96 0213 (passage 22), this concept is used as follows: Journal corpus will not perform much higher than 96.5% due to consistency problems. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "W96-0213.pdf",
+      "passage": 22,
+      "word_count_question": 14,
+      "word_count_answer": 25,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is Journal corpus perform applied according to W96 0213?"
+        },
+        {
+          "role": "assistant",
+          "content": "In W96 0213 (passage 22), this concept is used as follows: Journal corpus will not perform much higher than 96.5% due to consistency problems. [1]"
+        }
+      ],
+      "id": "qa-0073"
+    },
+    {
+      "question": "How can the approach involving Depending number languages described in document 1611.04558v2 be used in practice?",
+      "answer": "In document 1611.04558v2 (passage 14), this concept is used as follows: Depending on the number of languages a full training can take up to 10M steps and 3 weeks to converge (on roughly 100 GPUs). [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "1611.04558v2.pdf",
+      "passage": 14,
+      "word_count_question": 16,
+      "word_count_answer": 36,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving Depending number languages described in document 1611.04558v2 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1611.04558v2 (passage 14), this concept is used as follows: Depending on the number of languages a full training can take up to 10M steps and 3 weeks to converge (on roughly 100 GPUs). [1]"
+        }
+      ],
+      "id": "qa-0074"
+    },
+    {
+      "question": "In what style or context is Instead com-pute brevity applied according to P02 1040?",
+      "answer": "In P02 1040 (passage 15), this concept is used as follows: Instead, we com-pute the brevity penalty over the entire corpus to al-low some freedom at the [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "P02-1040.docx",
+      "passage": 15,
+      "word_count_question": 14,
+      "word_count_answer": 28,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is Instead com-pute brevity applied according to P02 1040?"
+        },
+        {
+          "role": "assistant",
+          "content": "In P02 1040 (passage 15), this concept is used as follows: Instead, we com-pute the brevity penalty over the entire corpus to al-low some freedom at the [1]"
+        }
+      ],
+      "id": "qa-0075"
+    },
+    {
+      "question": "What factual detail about Return highest probability appears in W96 0213?",
+      "answer": "Return highest probability sequence, s~l Experiments In order to conduct tagging experiments, the Wall St. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "random_sampling",
+      "source": "W96-0213.pdf",
+      "passage": 11,
+      "word_count_question": 11,
+      "word_count_answer": 16,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What factual detail about Return highest probability appears in W96 0213?"
+        },
+        {
+          "role": "assistant",
+          "content": "Return highest probability sequence, s~l Experiments In order to conduct tagging experiments, the Wall St. [1]"
+        }
+      ],
+      "id": "qa-0076"
+    },
+    {
+      "question": "How should a practitioner apply Adaptive cyber defense based on s41598 026 75362 x reference?",
+      "answer": "In s41598 026 75362 x reference (passage 65), this concept is used as follows: Adaptive cyber defense: Using machine learning to counter advanced persistent threats. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "s41598-026-75362-x_reference.docx",
+      "passage": 65,
+      "word_count_question": 15,
+      "word_count_answer": 26,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply Adaptive cyber defense based on s41598 026 75362 x reference?"
+        },
+        {
+          "role": "assistant",
+          "content": "In s41598 026 75362 x reference (passage 65), this concept is used as follows: Adaptive cyber defense: Using machine learning to counter advanced persistent threats. [1]"
+        }
+      ],
+      "id": "qa-0077"
+    },
+    {
+      "question": "According to Collobert 2011, what key fact is stated about Journal Machine Learning?",
+      "answer": "Journal of Machine Learning Research (JMLR), 5:361–397, 2004. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "stratified_sampling",
+      "source": "Collobert-2011.docx",
+      "passage": 99,
+      "word_count_question": 13,
+      "word_count_answer": 9,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "According to Collobert 2011, what key fact is stated about Journal Machine Learning?"
+        },
+        {
+          "role": "assistant",
+          "content": "Journal of Machine Learning Research (JMLR), 5:361–397, 2004. [1]"
+        }
+      ],
+      "id": "qa-0078"
+    },
+    {
+      "question": "In what style or context is examples above different applied according to document 1706.03762v7?",
+      "answer": "In document 1706.03762v7 (passage 34), this concept is used as follows: We give two such examples above, from two different heads from the encoder self-attention at layer 5 of 6. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "stratified_sampling",
+      "source": "1706.03762v7.pdf",
+      "passage": 34,
+      "word_count_question": 14,
+      "word_count_answer": 31,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In what style or context is examples above different applied according to document 1706.03762v7?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1706.03762v7 (passage 34), this concept is used as follows: We give two such examples above, from two different heads from the encoder self-attention at layer 5 of 6. [1]"
+        }
+      ],
+      "id": "qa-0079"
+    },
+    {
+      "question": "Hi AI-Pedia, what can you help me with today?",
+      "answer": "Hello! I can answer your questions about AI concepts, architectures, and papers in your knowledge base, complete with clickable sources.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 9,
+      "word_count_answer": 20,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hi AI-Pedia, what can you help me with today?"
+        },
+        {
+          "role": "assistant",
+          "content": "Hello! I can answer your questions about AI concepts, architectures, and papers in your knowledge base, complete with clickable sources."
+        }
+      ],
+      "id": "qa-0080"
+    },
+    {
+      "question": "According to document 2005.11401v4, what key fact is stated about indicates factually incorrect?",
+      "answer": "‘?’ indicates factually incorrect responses, * indicates partially correct responses. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "stratified_sampling",
+      "source": "2005.11401v4.pdf",
+      "passage": 21,
+      "word_count_question": 13,
+      "word_count_answer": 11,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "According to document 2005.11401v4, what key fact is stated about indicates factually incorrect?"
+        },
+        {
+          "role": "assistant",
+          "content": "‘?’ indicates factually incorrect responses, * indicates partially correct responses. [1]"
+        }
+      ],
+      "id": "qa-0081"
+    },
+    {
+      "question": "What does Collobert 2011 (passage 104) explain regarding Semi-supervised sequential labeling?",
+      "answer": "Semi-supervised sequential labeling and segmentation using giga-word scale unlabeled data. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "random_sampling",
+      "source": "Collobert-2011.docx",
+      "passage": 104,
+      "word_count_question": 11,
+      "word_count_answer": 11,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does Collobert 2011 (passage 104) explain regarding Semi-supervised sequential labeling?"
+        },
+        {
+          "role": "assistant",
+          "content": "Semi-supervised sequential labeling and segmentation using giga-word scale unlabeled data. [1]"
+        }
+      ],
+      "id": "qa-0082"
+    },
+    {
+      "question": "According to document 1706.03762v7, what key fact is stated about factor affecting ability?",
+      "answer": "One key factor affecting the ability to learn such dependencies is the length of the paths forward and backward signals have to traverse in the network. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "random_sampling",
+      "source": "1706.03762v7.pdf",
+      "passage": 15,
+      "word_count_question": 13,
+      "word_count_answer": 27,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "According to document 1706.03762v7, what key fact is stated about factor affecting ability?"
+        },
+        {
+          "role": "assistant",
+          "content": "One key factor affecting the ability to learn such dependencies is the length of the paths forward and backward signals have to traverse in the network. [1]"
+        }
+      ],
+      "id": "qa-0083"
+    },
+    {
+      "question": "What does s41598 026 75362 x reference (passage 22) explain regarding framework compares settings?",
+      "answer": "The framework compares of two settings of the baseline workflow-oriented scheduling scheme and a modified and contemporary scheduling scheme. [1]",
+      "category": "factual",
+      "style": "factual",
+      "sampling_method": "random_sampling",
+      "source": "s41598-026-75362-x_reference.docx",
+      "passage": 22,
+      "word_count_question": 14,
+      "word_count_answer": 20,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What does s41598 026 75362 x reference (passage 22) explain regarding framework compares settings?"
+        },
+        {
+          "role": "assistant",
+          "content": "The framework compares of two settings of the baseline workflow-oriented scheduling scheme and a modified and contemporary scheduling scheme. [1]"
+        }
+      ],
+      "id": "qa-0084"
+    },
+    {
+      "question": "How should a practitioner apply Evaluators generations speciﬁc based on document 2005.11401v4?",
+      "answer": "In document 2005.11401v4 (passage 19), this concept is used as follows: Evaluators also ﬁnd RAG generations to be more speciﬁc by a large margin. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "2005.11401v4.pdf",
+      "passage": 19,
+      "word_count_question": 12,
+      "word_count_answer": 25,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply Evaluators generations speciﬁc based on document 2005.11401v4?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 2005.11401v4 (passage 19), this concept is used as follows: Evaluators also ﬁnd RAG generations to be more speciﬁc by a large margin. [1]"
+        }
+      ],
+      "id": "qa-0085"
+    },
+    {
+      "question": "How can the approach involving Advances generative models described in K16 1002 be used in practice?",
+      "answer": "In K16 1002 (passage 20), this concept is used as follows: Advances in generative models of this kind could be promising as a means of generating text while using adversarial training methods, which require diﬀerentiable generators. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "K16-1002.pdf",
+      "passage": 20,
+      "word_count_question": 16,
+      "word_count_answer": 37,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How can the approach involving Advances generative models described in K16 1002 be used in practice?"
+        },
+        {
+          "role": "assistant",
+          "content": "In K16 1002 (passage 20), this concept is used as follows: Advances in generative models of this kind could be promising as a means of generating text while using adversarial training methods, which require diﬀerentiable generators. [1]"
+        }
+      ],
+      "id": "qa-0086"
+    },
+    {
+      "question": "In short, what is noted about failure rates tests?",
+      "answer": "The failure rates for the NER tests indicate that these models are relying on shortcuts such as anchoring on named. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "random_sampling",
+      "source": "2020.acl-main.442.pdf",
+      "passage": 28,
+      "word_count_question": 9,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In short, what is noted about failure rates tests?"
+        },
+        {
+          "role": "assistant",
+          "content": "The failure rates for the NER tests indicate that these models are relying on shortcuts such as anchoring on named. [1]"
+        }
+      ],
+      "id": "qa-0087"
+    },
+    {
+      "question": "Could you summarize that more simply for me?",
+      "answer": "Sure—tell me which point felt dense and I will break it down step by step using the source passages.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 8,
+      "word_count_answer": 19,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Could you summarize that more simply for me?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure—tell me which point felt dense and I will break it down step by step using the source passages."
+        }
+      ],
+      "id": "qa-0088"
+    },
+    {
+      "question": "In short, what is noted about processing decomposition formulated?",
+      "answer": "The processing time decomposition is formulated on the basis of the per-flow actor execution model in CA-AI architecture, which quantifies. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "random_sampling",
+      "source": "s41598-026-75362-x_reference.docx",
+      "passage": 26,
+      "word_count_question": 9,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In short, what is noted about processing decomposition formulated?"
+        },
+        {
+          "role": "assistant",
+          "content": "The processing time decomposition is formulated on the basis of the per-flow actor execution model in CA-AI architecture, which quantifies. [1]"
+        }
+      ],
+      "id": "qa-0089"
+    },
+    {
+      "question": "Give a short answer on example al.12 utilize from s41598 026 74685 z reference.",
+      "answer": "For example, Han et al.12 utilize unmodified optical images, allowing the CNN to internally extract contrast, color, edge, and shape. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "stratified_sampling",
+      "source": "s41598-026-74685-z_reference.docx",
+      "passage": 5,
+      "word_count_question": 14,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give a short answer on example al.12 utilize from s41598 026 74685 z reference."
+        },
+        {
+          "role": "assistant",
+          "content": "For example, Han et al.12 utilize unmodified optical images, allowing the CNN to internally extract contrast, color, edge, and shape. [1]"
+        }
+      ],
+      "id": "qa-0090"
+    },
+    {
+      "question": "In short, what is noted about Proceedings ACL-08 pages?",
+      "answer": "In Proceedings of ACL-08: HLT, pages 737–745, Columbus, OH. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "random_sampling",
+      "source": "J18-1006.docx",
+      "passage": 6,
+      "word_count_question": 9,
+      "word_count_answer": 10,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In short, what is noted about Proceedings ACL-08 pages?"
+        },
+        {
+          "role": "assistant",
+          "content": "In Proceedings of ACL-08: HLT, pages 737–745, Columbus, OH. [1]"
+        }
+      ],
+      "id": "qa-0091"
+    },
+    {
+      "question": "Can you keep the next explanation brief and easy to follow? (Specifically about slidsahre file (2))",
+      "answer": "Of course. Ask your next question and I will keep the answer concise and clear with source references.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "random_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 16,
+      "word_count_answer": 18,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Can you keep the next explanation brief and easy to follow? (Specifically about slidsahre file (2))"
+        },
+        {
+          "role": "assistant",
+          "content": "Of course. Ask your next question and I will keep the answer concise and clear with source references."
+        }
+      ],
+      "id": "qa-0092"
+    },
+    {
+      "question": "Give a short answer on Generate given s(i-1)j from W96 0213.",
+      "answer": "136 (b) Generate tags for wi, given s(i-1)j as previous tag context, and append each tag to s(i-1)j to make. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "stratified_sampling",
+      "source": "W96-0213.pdf",
+      "passage": 11,
+      "word_count_question": 11,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give a short answer on Generate given s(i-1)j from W96 0213."
+        },
+        {
+          "role": "assistant",
+          "content": "136 (b) Generate tags for wi, given s(i-1)j as previous tag context, and append each tag to s(i-1)j to make. [1]"
+        }
+      ],
+      "id": "qa-0093"
+    },
+    {
+      "question": "In short, what is noted about consider various neighborhoods?",
+      "answer": "They consider various data neighborhoods, including sentences of length dwin drawn from Ddwin . [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "random_sampling",
+      "source": "Collobert-2011.docx",
+      "passage": 48,
+      "word_count_question": 9,
+      "word_count_answer": 15,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In short, what is noted about consider various neighborhoods?"
+        },
+        {
+          "role": "assistant",
+          "content": "They consider various data neighborhoods, including sentences of length dwin drawn from Ddwin . [1]"
+        }
+      ],
+      "id": "qa-0094"
+    },
+    {
+      "question": "Hey! I am new to AI research concepts, where should I start? (Specifically about Collobert 2011)",
+      "answer": "Welcome! A great place to start is asking about core ideas like attention mechanisms, transformers, or retrieval-augmented generation.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "random_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 16,
+      "word_count_answer": 18,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hey! I am new to AI research concepts, where should I start? (Specifically about Collobert 2011)"
+        },
+        {
+          "role": "assistant",
+          "content": "Welcome! A great place to start is asking about core ideas like attention mechanisms, transformers, or retrieval-augmented generation."
+        }
+      ],
+      "id": "qa-0095"
+    },
+    {
+      "question": "How should a practitioner apply benefit self-attention could based on document 1706.03762v7?",
+      "answer": "In document 1706.03762v7 (passage 17), this concept is used as follows: As side benefit, self-attention could yield more interpretable models. [1]",
+      "category": "usage",
+      "style": "usage",
+      "sampling_method": "random_sampling",
+      "source": "1706.03762v7.pdf",
+      "passage": 17,
+      "word_count_question": 12,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "How should a practitioner apply benefit self-attention could based on document 1706.03762v7?"
+        },
+        {
+          "role": "assistant",
+          "content": "In document 1706.03762v7 (passage 17), this concept is used as follows: As side benefit, self-attention could yield more interpretable models. [1]"
+        }
+      ],
+      "id": "qa-0096"
+    },
+    {
+      "question": "Give a short answer on setting model’s global from K16 1002.",
+      "answer": "In this setting, our model’s global latent variable allows it to do well where simpler models fail. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "stratified_sampling",
+      "source": "K16-1002.pdf",
+      "passage": 4,
+      "word_count_question": 11,
+      "word_count_answer": 18,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Give a short answer on setting model’s global from K16 1002."
+        },
+        {
+          "role": "assistant",
+          "content": "In this setting, our model’s global latent variable allows it to do well where simpler models fail. [1]"
+        }
+      ],
+      "id": "qa-0097"
+    },
+    {
+      "question": "Thanks, that explanation helped a lot!",
+      "answer": "You're welcome! Let me know if you want to dive deeper into any topic or open one of the cited documents.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "stratified_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 6,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Thanks, that explanation helped a lot!"
+        },
+        {
+          "role": "assistant",
+          "content": "You're welcome! Let me know if you want to dive deeper into any topic or open one of the cited documents."
+        }
+      ],
+      "id": "qa-0098"
+    },
+    {
+      "question": "Hey there, how do you verify your answers?",
+      "answer": "Every factual answer is grounded in passages retrieved via hybrid BM25 and vector search, with numbered citations linked to the documents.",
+      "category": "smalltalk",
+      "style": "smalltalk",
+      "sampling_method": "random_sampling",
+      "source": "assistant_smalltalk",
+      "passage": 0,
+      "word_count_question": 8,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hey there, how do you verify your answers?"
+        },
+        {
+          "role": "assistant",
+          "content": "Every factual answer is grounded in passages retrieved via hybrid BM25 and vector search, with numbered citations linked to the documents."
+        }
+      ],
+      "id": "qa-0099"
+    },
+    {
+      "question": "In short, what is noted about extend Transformer problems?",
+      "answer": "We plan to extend the Transformer to problems involving input and output modalities other than text and to investigate local. [1]",
+      "category": "short_qa",
+      "style": "short_qa",
+      "sampling_method": "random_sampling",
+      "source": "1706.03762v7.pdf",
+      "passage": 26,
+      "word_count_question": 9,
+      "word_count_answer": 21,
+      "passed_filter": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "In short, what is noted about extend Transformer problems?"
+        },
+        {
+          "role": "assistant",
+          "content": "We plan to extend the Transformer to problems involving input and output modalities other than text and to investigate local. [1]"
+        }
+      ],
+      "id": "qa-0100"
+    }
+  ]
+}

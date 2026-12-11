@@ -12,6 +12,7 @@ Every decision: date, owner, reason. To change one later, discuss with all three
 | 6 | Parsed-element format | `{type: text/table/image, text, source_doc, page, location, section_path, image_path}`; one JSON per document in `data/parsed/<file>.json` | | `data_loader.py` reads it automatically | PROPOSED (Sivaselvan to confirm) |
 | 7 | Judge model | TBD (Priya) - must differ from the SLM | | | OPEN |
 | 8 | Repo layout | `common/`, `corpus/`, `golden/`, `fine_tuning/` (Henry), `agentic_rag/` (Sivaselvan), `eval_framework/` (Priya); branch per person, merge by pull request | | | PROPOSED |
+| 9 | Retriever settings (agentic_rag) | Hybrid: Okapi BM25 (`k1=1.5`, `b=0.75`) + Dense Vector (`sentence-transformers/all-MiniLM-L6-v2`, `alpha=0.5`) + Cross-Encoder Reranker (`cross-encoder/ms-marco-MiniLM-L-6-v2`, `min_rerank_score=0.32`); `chunk_size=1000` chars, `chunk_overlap=200`, `top_k=10`, `temperature=0.01` | 2026-12-11 | Balances exact keyword recall (BM25) and semantic similarity (MiniLM), filters noisy passages before SLM generation, and runs offline on CPU/GPU | PROPOSED (Sivaselvan) |
 
 ## Retriever signature (needed in week 2)
 `retrieve(query: str, k: int) -> list[{"text": str, "source": str, "location": str, "score": float}]`  (PROPOSED)

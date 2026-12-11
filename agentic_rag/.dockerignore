@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+feedback_store.json
+ui/node_modules/
+knowledge_base/final-corpus.zip
