@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@theme {
+ /* Dark theme (mentor request, Dec 10). To go back to light, restore the old values. */
+ --color-background: hsl(222 30% 8%);
+ --color-foreground: hsl(210 25% 92%);
+ --color-card: hsl(222 26% 12%);
+ --color-primary: hsl(217 85% 62%);
+ --color-primary-foreground: hsl(0 0% 100%);
+ --color-muted: hsl(222 20% 17%);
+ --color-muted-foreground: hsl(218 14% 64%);
+ --color-border: hsl(222 18% 22%);
+ --color-input: hsl(222 18% 26%);
+ --color-ring: hsl(217 85% 62%);
+ --color-popover: hsl(222 26% 14%);
+ --color-observe-blue: #60a5fa;
+ --color-observe-violet: #a78bfa;
+ --color-observe-teal: #2dd4bf;
+ --color-observe-warning: #fbbf24;
+ --color-observe-negative: #fb7185;
+ --color-observe-positive: #34d399;
+ /* brighter status colours so badges stay readable on dark cards */
+ --color-rose-600: #fb7185;
+ --color-amber-600: #fbbf24;
+ --color-emerald-600: #34d399;
+ --color-violet-600: #a78bfa;
+ --color-teal-600: #2dd4bf;
+ --color-sky-600: #38bdf8;
+}
+:root {
+ --observe-blue: var(--color-observe-blue);
+ --observe-violet: var(--color-observe-violet);
+ --observe-teal: var(--color-observe-teal);
+ --observe-warning: var(--color-observe-warning);
+ --observe-negative: var(--color-observe-negative);
+ --observe-positive: var(--color-observe-positive);
+}
+.metric-icon { display:inline-flex; align-items:center; justify-content:center; border-radius:0.5rem; padding:0.5rem; }
+.metric-icon-blue { background:rgb(37 99 235 / 10%); color:var(--observe-blue); }
+.metric-icon-violet { background:rgb(124 58 237 / 10%); color:var(--observe-violet); }
+.metric-icon-teal { background:rgb(13 148 136 / 10%); color:var(--observe-teal); }
+.metric-icon-warning { background:rgb(217 119 6 / 10%); color:var(--observe-warning); }
+.metric-icon-negative { background:rgb(225 29 72 / 10%); color:var(--observe-negative); }
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color-scheme: dark; font-synthesis:none; text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased; }
+* { box-sizing:border-box; }
+@layer base { *, ::before, ::after { border-color: var(--color-border); } }
+body { margin:0; background:var(--color-background); color:var(--color-foreground); min-width:320px; min-height:100vh; }
+button,select,input { font:inherit; }
+.status-dot { display:inline-block; width:7px; height:7px; border-radius:50%; background:#14b88a; box-shadow:0 0 0 3px rgb(20 184 138 / 12%); }
+.status-dot-muted { background:#94a3b8; box-shadow:none; }
+.table-row-interactive { cursor:pointer; }
+
+/* dark scrollbars and chart text */
+.recharts-cartesian-axis-tick-value { fill: var(--color-muted-foreground); }
+.recharts-legend-item-text { color: var(--color-muted-foreground) !important; }

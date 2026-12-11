@@ -1,0 +1,20 @@
+# secrets
+.env
+config.yaml
+eval_config.generated.yaml
+# installs and builds
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+# data
+*.db
+runs/
+reports/
+calibration/
+project_files/
+# hidden test questions: never share
+PRIVATE_*
+candidates.jsonl
+candidates_split.jsonl
