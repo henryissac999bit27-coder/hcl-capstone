@@ -1,0 +1,1 @@
+{"id": "p1-001", "question": "What is the paper about?", "history": [], "reference_answer": "The paper is about prompt injection attacks.", "difficulty": "simple", "category": "factual", "subcategory": "single_fact", "expected_route": "retrieve", "answerable": true, "evidence": [{"source_doc": "2604.27202v1.pdf", "location": "unknown", "text": ""}], "split": "custom"}

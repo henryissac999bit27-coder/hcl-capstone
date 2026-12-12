@@ -1,0 +1,160 @@
+{
+  "$defs": {
+    "Category": {
+      "enum": [
+        "factual",
+        "table",
+        "figure",
+        "multi_step",
+        "conversation",
+        "unanswerable",
+        "safety"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "Difficulty": {
+      "enum": [
+        "simple",
+        "medium",
+        "hard"
+      ],
+      "title": "Difficulty",
+      "type": "string"
+    },
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "source_doc": {
+          "description": "File name as listed in corpus_manifest.json",
+          "minLength": 1,
+          "title": "Source Doc",
+          "type": "string"
+        },
+        "location": {
+          "description": "e.g. 'page 4, Table 2' or 'slide 7'",
+          "minLength": 1,
+          "title": "Location",
+          "type": "string"
+        },
+        "text": {
+          "description": "Exact text (or, for a figure/slide, a short human description)",
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_doc",
+        "location",
+        "text"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "HistoryTurn": {
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "pattern": "^(user|assistant)$",
+          "title": "Role",
+          "type": "string"
+        },
+        "content": {
+          "minLength": 1,
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "content"
+      ],
+      "title": "HistoryTurn",
+      "type": "object"
+    },
+    "Route": {
+      "enum": [
+        "small_talk",
+        "retrieve",
+        "direct_answer"
+      ],
+      "title": "Route",
+      "type": "string"
+    },
+    "Split": {
+      "enum": [
+        "dev",
+        "test"
+      ],
+      "title": "Split",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "e.g. q_042",
+      "pattern": "^q_\\d{3,}$",
+      "title": "Id",
+      "type": "string"
+    },
+    "question": {
+      "minLength": 3,
+      "title": "Question",
+      "type": "string"
+    },
+    "history": {
+      "items": {
+        "$ref": "#/$defs/HistoryTurn"
+      },
+      "title": "History",
+      "type": "array"
+    },
+    "reference_answer": {
+      "minLength": 1,
+      "title": "Reference Answer",
+      "type": "string"
+    },
+    "difficulty": {
+      "$ref": "#/$defs/Difficulty"
+    },
+    "category": {
+      "$ref": "#/$defs/Category"
+    },
+    "subcategory": {
+      "title": "Subcategory",
+      "type": "string"
+    },
+    "expected_route": {
+      "$ref": "#/$defs/Route"
+    },
+    "answerable": {
+      "title": "Answerable",
+      "type": "boolean"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/Evidence"
+      },
+      "title": "Evidence",
+      "type": "array"
+    },
+    "split": {
+      "$ref": "#/$defs/Split"
+    }
+  },
+  "required": [
+    "id",
+    "question",
+    "reference_answer",
+    "difficulty",
+    "category",
+    "subcategory",
+    "expected_route",
+    "answerable",
+    "split"
+  ],
+  "title": "GoldenItem",
+  "type": "object"
+}
