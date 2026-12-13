@@ -1,0 +1,27 @@
+# Question sets shown in the dashboard (left menu under Evaluate, and the Evaluate dropdown).
+# file: path relative to this eval_framework folder.
+# private: true shows a warning on the dashboard (keep these questions away from the chatbot teams).
+# To add a set from another team: convert it with src/golden/convert_external.py, then add a block here.
+
+sets:
+  dev:
+    name: Dev set
+    file: golden/golden_dev.jsonl
+    description: 30 golden questions, shared openly. Use it for every new version you try.
+
+  test:
+    name: Test set
+    file: golden/PRIVATE_golden_test.jsonl
+    private: true
+    description: 120 hidden golden questions. Run each final version once. Never share these questions.
+
+  henry-100:
+    name: Henry's 100
+    file: golden/henry_100.jsonl
+    description: 100 questions sampled by Henry from his own question pool (qa_eval_100.jsonl). Difficulty is not rated.
+
+  added:
+    name: Added questions
+    file: golden/added_questions.jsonl
+    from_proposals: true
+    description: Questions proposed in the dashboard and accepted by you. Rebuilt from the accepted proposals before each run.

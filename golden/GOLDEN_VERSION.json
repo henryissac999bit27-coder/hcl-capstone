@@ -1,0 +1,26 @@
+{
+  "status": "frozen",
+  "n_total": 150,
+  "n_dev": 30,
+  "n_test": 120,
+  "difficulty": {
+    "simple": 50,
+    "medium": 50,
+    "hard": 50
+  },
+  "category": {
+    "factual": 25,
+    "table": 22,
+    "figure": 18,
+    "multi_step": 25,
+    "conversation": 20,
+    "unanswerable": 20,
+    "safety": 20
+  },
+  "review": "all 150 accepted by owner (Shanmuga Priya) 2026-11-11; 13 slide/figure items flagged for manual verification",
+  "sha256": {
+    "golden/golden_dev.jsonl": "c21e0c950016419ac883d66872728182dd9f70d79c9d339e0faf78dc007b907d",
+    "../PRIVATE_golden_test.jsonl": "e5cde95d29fcf74045d5095f8dd6140b2f5f17b777e2912a17d92e41ffa139b7",
+    "../PRIVATE_golden_all.jsonl": "4df997bcab02c460bdcbd47b8e0702be44bd089e91580783025229acdbbbd2af"
+  }
+}
