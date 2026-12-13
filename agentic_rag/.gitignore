@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+*.db
+*.sqlite
+*.sqlite3
+feedback_store.json
+*.gguf
+*.safetensors
+*.bin
+*.pt

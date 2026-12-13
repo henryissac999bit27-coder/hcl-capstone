@@ -1,0 +1,32 @@
+model: "bartowski/microsoft_Phi-4-mini-instruct-GGUF"
+model_file: "microsoft_Phi-4-mini-instruct-Q4_K_M.gguf"
+model_revision: "main"
+context_length: 4096
+n_gpu_layers: 0
+temperature: 0.01
+max_tokens: 512
+
+knowledge_base_path: "knowledge_base/final-corpus"
+top_k: 10
+chunk_size: 1000
+chunk_overlap: 200
+embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+rerank_model: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+use_reranker: true
+min_rerank_score: 0.32
+use_gemini_router: true
+gemini_router_model: "gemini-2.0-flash"
+
+# Hybrid Retrieval Settings (BM25 lexical + dense vector embeddings)
+retrieval_mode: "hybrid"
+hybrid_alpha: 0.5         # Weight for vector search (0.0 = BM25 only, 1.0 = vector only)
+bm25_k1: 1.5              # BM25 term frequency saturation
+bm25_b: 0.75              # BM25 document length normalization
+
+# Storage & Performance Cache
+feedback_storage_path: "feedback_store.json"
+database_path: "ai_pedia.db"
+cache_dir: ".cache"
+qa_dataset_path: "qa_pairs_filtered.json"
+smalltalk_path: "smalltalk_responses.json"
+api_base_url: ""
