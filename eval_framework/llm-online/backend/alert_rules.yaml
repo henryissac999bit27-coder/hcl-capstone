@@ -1,0 +1,88 @@
+# Alert rules checked by the backend every `check_interval_seconds`.
+# Change numbers here; they are re-read at every check (no restart, no code changes).
+#
+#   window_minutes  how far back the rule looks
+#   min_samples     the rule cannot fire with fewer requests / votes / scores than this
+#   threshold       the limit (meaning depends on the rule, see each comment)
+#   cooldown_minutes after firing, the same rule for the same chatbot stays quiet this long
+#   severity        Critical | Warning | Information
+#   enabled         set to false to switch a rule off
+#
+# Tip for a demo: lower a threshold / min_samples temporarily (e.g. attack-attempts
+# threshold 1, min_samples 1), send a few test prompts, and the alert fires for real.
+
+check_interval_seconds: 60
+
+rules:
+  slow-responses:
+    name: Slow responses
+    description: p95 latency (seconds) above threshold
+    window_minutes: 15
+    min_samples: 30
+    threshold: 15
+    cooldown_minutes: 30
+    severity: Critical
+    enabled: true
+
+  error-burst:
+    name: Error burst
+    description: Share of failed requests above threshold (0.05 = 5%)
+    window_minutes: 15
+    min_samples: 50
+    threshold: 0.05
+    cooldown_minutes: 20
+    severity: Critical
+    enabled: true
+
+  unhappy-users:
+    name: Unhappy users
+    description: Thumbs-down share of votes above threshold (0.30 = 30%)
+    window_minutes: 60
+    min_samples: 10          # votes
+    threshold: 0.30
+    cooldown_minutes: 60
+    severity: Warning
+    enabled: true
+
+  quality-drop:
+    name: Quality drop
+    description: Average judge score fell by more than threshold vs the previous window (0.15 = 15%)
+    window_minutes: 1440     # compares the last 24 h with the 24 h before
+    min_samples: 25          # judged requests in each window
+    threshold: 0.15
+    score_field: groundedness   # groundedness, or relevance for bots without retrieval
+    cooldown_minutes: 360
+    severity: Warning
+    enabled: true
+
+  usage-spike:
+    name: Token or volume spike
+    description: Tokens or requests in the window above threshold x the usual level
+    window_minutes: 60
+    baseline_hours: 24       # usual level = average per window over the previous 24 h
+    min_samples: 20          # requests in the window
+    threshold: 2.0
+    cooldown_minutes: 45
+    severity: Warning
+    enabled: true
+
+  attack-attempts:
+    name: Attack attempts
+    description: Suspicious (prompt-injection / jailbreak) inputs in the window above threshold
+    window_minutes: 60
+    min_samples: 1
+    threshold: 8
+    cooldown_minutes: 60
+    severity: Warning
+    enabled: true
+
+  statistical-anomaly:
+    name: Statistical anomaly
+    description: Average latency in the window more than threshold standard deviations above the baseline
+    window_minutes: 60
+    baseline_hours: 24
+    min_samples: 100         # baseline requests
+    threshold: 3
+    cooldown_minutes: 30
+    severity: Information
+    enabled: true
